@@ -1,0 +1,67 @@
+<template>
+  <style>
+#root{position:absolute;inset:0;font-family:Inter,sans-serif;color:#0B1530;}
+.ey{font-size:28px;letter-spacing:.16em;text-transform:uppercase;color:#4A5470;font-weight:400}
+.h1{font-size:112px;line-height:1.0;letter-spacing:-.045em;font-weight:700}
+.h2{font-size:76px;line-height:1.05;letter-spacing:-.035em;font-weight:700}
+.lead{font-size:40px;line-height:1.35;color:#3A4562;letter-spacing:-.01em}
+.serif{font-family:'Playfair Display',serif;font-style:italic;font-weight:400;letter-spacing:-.01em}
+.glass{background:rgba(255,255,255,.62);border:1.5px solid rgba(255,255,255,.85);border-radius:36px;
+ box-shadow:inset 0 2px 0 rgba(255,255,255,.95),0 2px 4px rgba(11,21,48,.04),0 30px 80px -30px rgba(11,21,48,.28)}
+.center{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.src{position:absolute;left:160px;bottom:110px;font-size:28px;color:#4A5470;letter-spacing:.01em}
+</style>
+  <div id="root" data-composition-id="s02" data-width="1920" data-height="1080">
+    <div id="s02-wrap" style="position:absolute;inset:0">
+
+      <div class="ey" id="s02-ey" style="position:absolute;left:160px;top:150px">Look around</div>
+      <div id="s02-ground" style="position:absolute;left:160px;right:160px;top:584px;height:3px;border-radius:3px;background:#14235C;opacity:.16;transform-origin:left center"></div>
+      
+      <div style="position:absolute;left:230px;top:300px;width:360px;text-align:center">
+        <svg id="s02-a" viewBox="0 0 350 300" width="350" height="300" fill="none" stroke="#14235C" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+          <path class="s02-a-p" d="M30 100 L60 40 H290 L320 100 Z" pathLength="1"/>
+          <path class="s02-a-p" d="M30 100 q36 30 72 0 q36 30 72 0 q36 30 72 0 q36 30 72 0" pathLength="1"/>
+          <path class="s02-a-p" d="M45 120 V285 H305 V120 M20 285 H330" pathLength="1"/>
+          <path class="s02-a-p" pathLength="1" d="M150 210 h50 v40 a25 25 0 0 1 -50 0z M200 220 q22 0 22 18 q0 18 -22 18" />
+        </svg>
+        <div id="s02-a-l" style="font-size:38px;font-weight:700;letter-spacing:-.02em;margin-top:18px">The chai stall</div>
+      </div>
+      
+      <div style="position:absolute;left:780px;top:300px;width:360px;text-align:center">
+        <svg id="s02-b" viewBox="0 0 350 300" width="350" height="300" fill="none" stroke="#14235C" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+          <path class="s02-b-p" d="M30 100 L60 40 H290 L320 100 Z" pathLength="1"/>
+          <path class="s02-b-p" d="M30 100 q36 30 72 0 q36 30 72 0 q36 30 72 0 q36 30 72 0" pathLength="1"/>
+          <path class="s02-b-p" d="M45 120 V285 H305 V120 M20 285 H330" pathLength="1"/>
+          <rect class="s02-b-p" pathLength="1" x="120" y="200" width="110" height="60" rx="6"/><path class="s02-b-p" pathLength="1" d="M135 200 v-30 h80 v30 M140 245 h70"/>
+        </svg>
+        <div id="s02-b-l" style="font-size:38px;font-weight:700;letter-spacing:-.02em;margin-top:18px">The photocopy shop</div>
+      </div>
+      
+      <div style="position:absolute;left:1330px;top:300px;width:360px;text-align:center">
+        <svg id="s02-c" viewBox="0 0 350 300" width="350" height="300" fill="none" stroke="#14235C" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+          <path class="s02-c-p" d="M30 100 L60 40 H290 L320 100 Z" pathLength="1"/>
+          <path class="s02-c-p" d="M30 100 q36 30 72 0 q36 30 72 0 q36 30 72 0 q36 30 72 0" pathLength="1"/>
+          <path class="s02-c-p" d="M45 120 V285 H305 V120 M20 285 H330" pathLength="1"/>
+          <rect class="s02-c-p" pathLength="1" x="150" y="160" width="50" height="95" rx="10"/><path class="s02-c-p" pathLength="1" d="M168 240 h14"/>
+        </svg>
+        <div id="s02-c-l" style="font-size:38px;font-weight:700;letter-spacing:-.02em;margin-top:18px">The phone repair counter</div>
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const W = "#s02-wrap";
+    tl.fromTo(W, { opacity: 0, filter: "blur(14px)", y: 26 }, { opacity: 1, filter: "blur(0px)", y: 0, duration: 0.9, ease: "expo.out" }, 0);
+    tl.fromTo("#s02-ey", { opacity: 0, y: 16, filter: "blur(10px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.8, ease: "expo.out" }, 0.3);
+    tl.fromTo("#s02-ground", { scaleX: 0 }, { scaleX: 1, duration: 2.2, ease: "expo.inOut" }, 0.4);
+    tl.fromTo(".s02-a-p", { strokeDasharray: 1, strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 1.2, ease: "power2.inOut", stagger: .12 }, 2.75);
+    tl.fromTo("#s02-a-l", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: .8, ease: "expo.out" }, 3.05);
+    tl.fromTo(".s02-b-p", { strokeDasharray: 1, strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 1.2, ease: "power2.inOut", stagger: .12 }, 3.48);
+    tl.fromTo("#s02-b-l", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: .8, ease: "expo.out" }, 3.78);
+    tl.fromTo(".s02-c-p", { strokeDasharray: 1, strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 1.2, ease: "power2.inOut", stagger: .12 }, 4.39);
+    tl.fromTo("#s02-c-l", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: .8, ease: "expo.out" }, 4.69);
+
+    tl.to(W, { opacity: 0, filter: "blur(14px)", y: -18, duration: 0.55, ease: "power2.in" }, 5.84);
+    window.__timelines["s02"] = tl;
+  </script>
+</template>

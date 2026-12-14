@@ -1,0 +1,72 @@
+<template>
+  <style>
+    @font-face { font-family: "Caveat"; src: url("assets/fonts/Caveat-700-latin.woff2") format("woff2"); font-weight: 700; font-display: block; }
+    #root { position: absolute; inset: 0; overflow: hidden; font-family: Inter, sans-serif; color: #1B2A5E; }
+    #a07-ground { position: absolute; inset: 0; background: #F4EFE4; }
+    #a07-wrap { position: absolute; inset: 0; transform-origin: 50% 50%; }
+    .ink path, path.ink { fill: none; stroke: #1B2A5E; stroke-width: 4.5; stroke-linecap: round; stroke-linejoin: round; }
+    .ink .mk, path.mk { stroke: none !important; }
+    .thin path { stroke-width: 3; }
+    .far path { stroke: rgba(27,42,94,.28); stroke-width: 3.5; }
+    .accent, path.accent { stroke: #E5484D !important; stroke-width: 6 !important; fill: none; }
+    .mk { mix-blend-mode: multiply; opacity: .92; }
+    .hand { font-family: "Caveat", cursive; font-weight: 700; }
+    .src { position: absolute; left: 96px; bottom: 54px; font-size: 28px; color: #4A5470; letter-spacing: .01em; }
+    .tag { position: absolute; left: 96px; top: 64px; font-size: 28px; letter-spacing: .16em; color: #4A5470; text-transform: uppercase; }
+    svg.stage { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; overflow: visible; }
+    
+  </style>
+  <div id="root" data-composition-id="a07" data-width="1920" data-height="1080">
+    <div id="a07-ground"></div>
+    <div id="a07-wrap" data-layout-allow-overflow>
+      <div id="a07-cam" style="position:absolute;inset:0;transform-origin:50% 50%">
+      <svg class="stage" viewBox="0 0 1920 1080"><g class="ink" id="clock"><path d="M1720.9 330.1 Q1734.5 380.0 1721.3 430.1 Q1708.1 480.2 1675.6 519.9 Q1643.2 559.6 1597.6 583.7 Q1552.0 607.7 1500.3 606.4 Q1448.6 605.2 1402.0 583.3 Q1355.4 561.3 1322.2 521.5 Q1289.0 481.6 1280.7 430.8 Q1272.4 380.0 1283.2 330.4 Q1293.9 280.8 1325.8 241.1 Q1357.7 201.5 1402.8 176.6 Q1447.9 151.8 1499.1 155.7 Q1550.3 159.7 1598.1 178.3 Q1645.9 197.0 1676.7 238.6 Q1707.4 280.1 1720.9 330.1"/><path d="M1696.2 380.0 Q1708.9 381.3 1724.4 380.0" /><path d="M1670.3 478.5 Q1683.3 486.0 1695.4 492.9" /><path d="M1598.5 550.6 Q1606.9 562.1 1612.3 575.7" /><path d="M1499.6 577.9 Q1499.8 588.8 1500.3 605.3" /><path d="M1400.6 550.3 Q1393.2 564.2 1387.0 574.4" /><path d="M1329.9 479.1 Q1315.6 483.4 1304.6 492.9" /><path d="M1303.5 380.2 Q1290.5 379.0 1275.1 379.4" /><path d="M1330.2 281.5 Q1315.3 275.6 1306.0 266.7" /><path d="M1401.4 209.2 Q1395.8 199.6 1388.0 184.6" /><path d="M1500.1 183.9 Q1499.6 171.1 1499.7 155.8" /><path d="M1597.7 209.6 Q1606.8 196.1 1612.0 185.6" /><path d="M1671.1 280.5 Q1685.0 276.2 1695.4 267.7" /></g><g id="hand-w"><g id="hand" class="ink"><path d="M1500 380 L1500 200"/></g></g><g id="nine"><g id="g9-0" class="ink"><path d="M202.3 750.0 Q249.0 749.0 297.5 749.1 M295.9 747.7 Q279.0 824.8 263.7 902.1 M267.8 901.0 Q250.2 901.2 232.6 899.0 M235.5 902.0 Q219.9 825.9 205.2 747.6" /><path d="M218.3 766.3 Q231.0 831.3 242.3 892.7" /><path d="M228.9 767.7 Q235.7 830.8 244.9 892.5" /><path d="M240.0 766.1 Q243.1 829.4 248.0 893.6" /><path d="M250.5 767.5 Q249.6 828.7 249.5 892.2" /><path d="M259.7 766.8 Q256.3 828.8 252.4 893.1" /><path d="M271.8 767.1 Q262.7 829.7 254.9 893.7" /><path d="M281.5 766.1 Q270.3 829.8 257.7 893.1" /></g><g id="g9-1" class="ink"><path d="M351.8 749.5 Q400.8 748.8 447.6 750.1 M445.2 748.0 Q428.5 827.0 413.7 902.4 M418.1 899.1 Q398.7 899.9 381.3 900.3 M384.9 903.3 Q370.9 823.6 355.3 747.3" /><path d="M369.4 767.8 Q379.1 830.8 392.3 892.2" /><path d="M379.1 767.8 Q386.5 829.2 395.0 892.1" /><path d="M389.8 766.0 Q394.1 831.5 397.4 893.5" /><path d="M400.4 766.5 Q400.8 830.5 399.3 893.2" /><path d="M410.1 766.6 Q405.3 830.9 402.6 892.3" /><path d="M420.1 766.5 Q414.1 831.3 405.9 893.7" /><path d="M432.5 767.0 Q419.4 830.0 408.5 892.7" /></g><g id="g9-2" class="ink"><path d="M501.6 749.7 Q550.0 748.8 597.3 749.6 M596.2 746.6 Q581.3 823.1 565.2 902.9 M568.1 900.3 Q549.8 898.1 532.4 900.7 M534.9 903.5 Q520.4 823.2 504.3 746.2" /><path d="M517.7 766.7 Q528.5 828.7 541.7 892.3" /><path d="M528.7 766.3 Q537.7 829.9 544.1 893.3" /><path d="M538.5 766.3 Q544.1 830.6 548.0 892.1" /><path d="M550.8 766.8 Q549.8 830.9 549.0 893.8" /><path d="M560.2 768.0 Q555.7 830.1 552.3 892.6" /><path d="M570.9 766.2 Q562.8 830.8 556.1 893.1" /><path d="M581.8 768.0 Q569.9 829.9 558.2 892.8" /></g><g id="g9-3" class="ink"><path d="M652.1 750.9 Q699.0 748.2 747.5 749.4 M745.7 747.9 Q728.1 825.9 714.6 903.7 M718.3 900.6 Q700.5 898.7 681.3 900.2 M686.4 902.1 Q668.2 823.6 653.6 747.9" /><path d="M668.3 767.4 Q680.2 830.4 690.9 893.3" /><path d="M678.9 767.9 Q686.7 830.6 695.4 892.1" /><path d="M689.3 767.7 Q692.0 830.5 697.1 892.6" /><path d="M700.0 767.8 Q699.2 830.5 700.8 893.1" /><path d="M709.6 766.7 Q707.7 829.8 702.6 892.5" /><path d="M720.4 766.8 Q714.7 830.8 705.1 892.3" /><path d="M731.5 766.8 Q721.0 831.5 708.0 892.7" /></g><g id="g9-4" class="ink"><path d="M802.8 750.3 Q849.3 749.9 898.4 749.8 M895.9 747.6 Q879.8 823.1 864.4 902.0 M867.8 899.3 Q851.1 900.4 831.3 899.7 M835.5 903.7 Q820.7 826.9 804.0 747.2" /><path d="M819.2 767.0 Q830.0 828.6 842.0 893.0" /><path d="M829.6 766.4 Q837.4 831.5 843.9 892.2" /><path d="M840.0 766.8 Q842.7 831.3 846.2 892.1" /><path d="M849.3 766.6 Q849.9 831.0 849.4 893.8" /><path d="M861.5 767.5 Q857.3 829.6 852.8 892.2" /><path d="M871.0 767.2 Q864.0 830.3 855.0 893.9" /><path d="M881.8 766.3 Q870.0 829.9 858.5 893.3" /></g><g id="g9-5" class="ink"><path d="M952.6 750.3 Q1001.1 751.5 1048.8 750.8 M1046.1 746.7 Q1028.8 825.6 1014.1 902.0 M1018.3 899.9 Q998.6 899.6 982.5 899.6 M986.3 902.1 Q971.1 823.1 954.9 747.5" /><path d="M969.4 766.4 Q980.1 830.0 992.5 893.7" /><path d="M978.2 767.4 Q986.3 830.5 994.8 893.3" /><path d="M989.4 766.1 Q994.7 831.1 997.0 892.5" /><path d="M999.1 767.0 Q1000.9 829.6 1000.4 893.5" /><path d="M1009.9 768.0 Q1007.9 831.1 1002.3 893.4" /><path d="M1021.2 766.6 Q1014.1 829.0 1005.0 893.6" /><path d="M1031.3 767.8 Q1019.4 829.8 1008.7 893.0" /></g><g id="g9-6" class="ink"><path d="M1102.9 750.8 Q1150.9 748.9 1198.1 749.7 M1196.0 746.4 Q1181.3 823.8 1164.0 902.4 M1168.3 900.1 Q1150.3 901.1 1132.7 900.1 M1134.7 903.2 Q1118.5 824.1 1105.3 746.6" /><path d="M1118.3 766.5 Q1130.4 830.8 1141.3 893.7" /><path d="M1128.4 766.7 Q1135.9 831.2 1144.1 893.8" /><path d="M1139.8 766.9 Q1143.1 831.4 1147.2 893.9" /><path d="M1149.6 766.5 Q1148.9 830.1 1149.4 893.7" /><path d="M1161.5 767.5 Q1157.3 829.2 1153.7 893.9" /><path d="M1171.3 767.2 Q1164.0 831.3 1155.5 893.5" /><path d="M1182.3 766.0 Q1171.0 831.1 1159.3 893.5" /></g><g id="g9-7" class="ink"><path d="M1252.7 750.8 Q1299.4 748.5 1347.1 749.9 M1344.9 746.3 Q1331.6 825.2 1314.9 903.3 M1318.7 899.8 Q1301.2 901.8 1282.6 899.9 M1285.4 902.0 Q1271.6 824.3 1254.6 746.9" /><path d="M1267.6 766.7 Q1279.4 831.5 1290.8 893.2" /><path d="M1278.9 766.8 Q1286.7 829.2 1294.0 893.4" /><path d="M1288.9 767.2 Q1294.4 830.3 1297.4 892.0" /><path d="M1300.4 766.1 Q1301.1 829.9 1299.2 893.3" /><path d="M1310.3 767.4 Q1306.4 830.0 1303.0 893.0" /><path d="M1321.1 766.3 Q1311.9 831.3 1305.2 892.1" /><path d="M1331.3 767.1 Q1321.5 828.7 1308.8 892.6" /></g><g id="g9-8" class="ink"><path d="M1401.9 749.9 Q1450.5 751.1 1498.9 749.6 M1495.8 746.6 Q1481.6 826.0 1464.4 903.6 M1468.2 900.3 Q1448.5 898.0 1432.3 899.3 M1435.6 902.3 Q1419.2 825.9 1405.3 747.3" /><path d="M1418.3 766.6 Q1430.6 829.2 1441.5 892.1" /><path d="M1429.0 768.0 Q1438.0 828.8 1444.8 893.6" /><path d="M1438.8 766.8 Q1444.5 828.6 1447.9 893.3" /><path d="M1450.7 767.1 Q1449.5 828.8 1450.8 893.9" /><path d="M1461.0 767.5 Q1458.0 830.7 1453.3 892.9" /><path d="M1470.7 767.6 Q1464.7 830.2 1456.1 893.2" /><path d="M1481.2 767.4 Q1471.2 830.9 1458.6 892.2" /></g></g><path id="x1" class="accent" d="M140 160 L1020 420" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/><path id="x2" class="accent" d="M1020 160 L140 420" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/></svg>
+      
+  <div id="a07-tag" class="tag" style="opacity:0">The ₹1 lakh test</div>
+  <div id="claim" class="hand" style="position:absolute;left:150px;top:180px;font-size:110px;line-height:1;opacity:0">₹1 lakh a day<br/><span style="font-size:60px;color:#4A5470">in sales, at ₹15 a cup</span></div>
+  <div id="cups" style="position:absolute;left:150px;top:470px;font-size:150px;font-weight:700;letter-spacing:-.05em;line-height:1;opacity:0"><span id="cups-n">0</span> <span style="font-size:60px;font-weight:500;color:#4A5470">cups</span></div>
+  <div id="pace" class="hand" style="position:absolute;left:250px;top:930px;font-size:58px;color:#E5484D;opacity:0">9 cups. Every minute. For 12 hours.</div>
+  <div id="profit" style="position:absolute;left:1180px;top:700px;width:640px;font-size:46px;line-height:1.25;opacity:0">₹1 lakh a day in <b>profit</b>?<br/><span style="font-size:110px;font-weight:700;letter-spacing:-.05em">~13,900</span> cups</div>
+  <div id="verdict" class="hand" style="position:absolute;left:150px;top:640px;width:1000px;font-size:74px;line-height:1.05;opacity:0">Not lying about the chai.<br/><span style="color:#E5484D">Lying about the maths.</span></div>
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    
+    window.hwOnUpdate = function (tl, fn) {
+      if (!tl.__hwRenders) { tl.__hwRenders = []; tl.eventCallback("onUpdate", function () { for (var i = 0; i < tl.__hwRenders.length; i++) tl.__hwRenders[i](); }); }
+      tl.__hwRenders.push(fn); fn();
+    };
+    window.hwHash = function (n, seed) { var x = Math.sin(n * 127.1 + (seed || 1) * 311.7) * 43758.5453; return (x - Math.floor(x)) * 2 - 1; };
+    window.hwBoil = function (tl, target, o) {
+      o = o || {}; var amp = o.amp ?? 1.6, rot = o.rot ?? .5, drop = o.frameDrop || 3, seed = o.seed || 1;
+      var els = gsap.utils.toArray(target);
+      hwOnUpdate(tl, function () {
+        var step = Math.floor((tl.time() * 30) / drop);
+        for (var i = 0; i < els.length; i++) gsap.set(els[i], { x: hwHash(step * 3 + i * 97, seed) * amp, y: hwHash(step * 3 + 1 + i * 97, seed) * amp, rotation: hwHash(step * 3 + 2 + i * 97, seed) * rot });
+      });
+    };
+    tl.fromTo("#a07-wrap", { x: 420, filter: "blur(18px)", opacity: 1 }, { x: 0, filter: "blur(0px)", duration: .32, ease: "power3.out" }, 0);
+    tl.fromTo("#a07-cam", { scale: 1 }, { scale: 1.03, duration: 28.10, ease: "none" }, 0);
+        tl.fromTo("#a07-tag", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.7, ease: "expo.out" }, 0.30);
+    tl.fromTo("#claim", { clipPath: "inset(-20% 100% -20% 0)", opacity: 1 }, { clipPath: "inset(-20% 0% -20% 0)", opacity: 1, duration: 0.9, ease: "power1.inOut" }, 2.24);
+    tl.set("#cups", { opacity: 1 }, 7.35);
+    const c299117 = { v: 0 }; tl.fromTo(c299117, { v: 0 }, { v: 6667, duration: 1.8, ease: "expo.out", onUpdate: function () { const o = c299117; document.querySelector("#cups-n").textContent = "" + Math.round(o.v).toLocaleString('en-IN') + ""; } }, 7.35);
+    tl.fromTo("#clock", { opacity: 0 }, { opacity: 1, duration: .4 }, 7.35);
+    tl.fromTo("#hand", { rotation: 0, transformOrigin: "1500px 380px" }, { rotation: 720, duration: 4.5, ease: "power1.inOut" }, 10.44);
+    tl.fromTo("#nine > g", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: .3, stagger: .09, ease: "back.out(2)" }, 10.64);
+    tl.fromTo("#pace", { clipPath: "inset(-20% 100% -20% 0)", opacity: 1 }, { clipPath: "inset(-20% 0% -20% 0)", opacity: 1, duration: 0.9, ease: "power1.inOut" }, 11.52);
+    tl.to("#cups, #nine, #pace, #claim", { opacity: .18, duration: .4 }, 16.76);
+    tl.fromTo("#profit", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.5, ease: "expo.out" }, 17.16);
+    tl.to("#cups, #nine, #pace, #clock, #hand-w, #profit", { opacity: 0, duration: .3 }, 21.44);
+    tl.to("#claim", { opacity: 1, duration: .3 }, 21.44);
+    tl.fromTo("#x1", { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 0.35, ease: "power2.inOut" }, 21.74);
+    tl.fromTo("#x2", { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 0.35, ease: "power2.inOut" }, 21.99);
+    tl.fromTo("#verdict", { clipPath: "inset(-20% 100% -20% 0)", opacity: 1 }, { clipPath: "inset(-20% 0% -20% 0)", opacity: 1, duration: 1.2, ease: "power1.inOut" }, 22.04);
+        hwBoil(tl, "#clock", { amp: 1.2, rot: 0.2, seed: 81 });
+    hwBoil(tl, "#nine > g", { amp: 1.4, rot: 0.6, seed: 82 });
+    
+    window.__timelines["a07"] = tl;
+  </script>
+</template>

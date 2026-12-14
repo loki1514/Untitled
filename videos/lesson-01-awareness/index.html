@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <title>GAME · Lesson 1 · From job-seeker to job-creator</title>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1920px; height: 1080px; overflow: hidden; background: #F6F7FB; }
+      #root { position: relative; width: 100%; height: 100%; font-family: Inter, sans-serif; }
+      #bg { position: absolute; inset: 0; background: #F6F7FB; overflow: hidden; }
+      .blob { position: absolute; border-radius: 50%; filter: blur(140px); opacity: .55; }
+      #chrome { position: absolute; inset: 0; pointer-events: none; z-index: 50; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="149.43" data-width="1920" data-height="1080">
+      <!-- living paper: four soft inks that drift for the whole lesson -->
+      <div id="bg" data-layout-ignore>
+        <div id="b1" class="blob" style="left:-200px;top:-260px;width:900px;height:900px;background:#9DB8FF"></div>
+        <div id="b2" class="blob" style="left:1200px;top:-200px;width:860px;height:860px;background:#C6B5FF"></div>
+        <div id="b3" class="blob" style="left:900px;top:600px;width:900px;height:900px;background:#FFD3B8"></div>
+        <div id="b4" class="blob" style="left:-100px;top:640px;width:800px;height:800px;background:#FFE3A1"></div>
+      </div>
+      <div id="s01" data-composition-id="s01" data-composition-src="compositions/s01.html" data-start="0.00" data-duration="5.00" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="s02" data-composition-id="s02" data-composition-src="compositions/s02.html" data-start="5.00" data-duration="6.44" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="s03" data-composition-id="s03" data-composition-src="compositions/s03.html" data-start="11.44" data-duration="7.51" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="s04" data-composition-id="s04" data-composition-src="compositions/s04.html" data-start="18.96" data-duration="6.95" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="s05" data-composition-id="s05" data-composition-src="compositions/s05.html" data-start="25.90" data-duration="5.05" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="s06" data-composition-id="s06" data-composition-src="compositions/s06.html" data-start="30.95" data-duration="6.26" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="s06b" data-composition-id="s06b" data-composition-src="compositions/s06b.html" data-start="37.21" data-duration="4.50" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="s07" data-composition-id="s07" data-composition-src="compositions/s07.html" data-start="41.71" data-duration="9.14" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="s08" data-composition-id="s08" data-composition-src="compositions/s08.html" data-start="50.85" data-duration="5.84" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="s09" data-composition-id="s09" data-composition-src="compositions/s09.html" data-start="56.69" data-duration="11.78" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="s10" data-composition-id="s10" data-composition-src="compositions/s10.html" data-start="68.47" data-duration="7.19" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="s11" data-composition-id="s11" data-composition-src="compositions/s11.html" data-start="75.66" data-duration="10.62" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="s12" data-composition-id="s12" data-composition-src="compositions/s12.html" data-start="86.29" data-duration="8.02" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="s13" data-composition-id="s13" data-composition-src="compositions/s13.html" data-start="94.31" data-duration="10.02" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="s14" data-composition-id="s14" data-composition-src="compositions/s14.html" data-start="104.33" data-duration="10.25" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="s15" data-composition-id="s15" data-composition-src="compositions/s15.html" data-start="114.58" data-duration="7.47" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="s16" data-composition-id="s16" data-composition-src="compositions/s16.html" data-start="122.05" data-duration="10.74" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="s17" data-composition-id="s17" data-composition-src="compositions/s17.html" data-start="132.79" data-duration="9.64" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="s18" data-composition-id="s18" data-composition-src="compositions/s18.html" data-start="142.43" data-duration="7.00" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <!-- persistent chrome: lesson tag + GAME mark, hidden during sting and outro -->
+      <div id="chrome" class="clip" data-start="5.00" data-duration="137.43" data-track-index="2" data-track-kind="graphics">
+        <div id="chrome-in" style="position:absolute;inset:0">
+          <div data-layout-ignore style="position:absolute;left:96px;top:72px;font-size:24px;letter-spacing:.16em;color:#4A5470">AN-IDEA · LESSON 1 · AWARENESS</div>
+          <div style="position:absolute;right:96px;top:62px;font-family:'Playfair Display',serif;font-weight:700;font-size:34px;letter-spacing:.06em;color:#14235C">GAME</div>
+          <div style="position:absolute;left:96px;right:96px;bottom:56px;height:3px;border-radius:3px;background:rgba(11,21,48,.07)"><div id="prog" style="height:100%;width:100%;border-radius:3px;background:#E3A42B;transform-origin:left center"></div></div>
+        </div>
+      </div>
+      <audio id="vo-s02" class="clip" src="assets/vo/s02.wav" data-start="5.70" data-duration="4.64" data-track-index="3" data-volume="1"></audio>
+      <audio id="vo-s03" class="clip" src="assets/vo/s03.wav" data-start="12.14" data-duration="5.71" data-track-index="3" data-volume="1"></audio>
+      <audio id="vo-s04" class="clip" src="assets/vo/s04.wav" data-start="19.66" data-duration="3.95" data-track-index="3" data-volume="1"></audio>
+      <audio id="vo-s05" class="clip" src="assets/vo/s05.wav" data-start="26.60" data-duration="3.25" data-track-index="3" data-volume="1"></audio>
+      <audio id="vo-s06" class="clip" src="assets/vo/s06.wav" data-start="31.65" data-duration="4.46" data-track-index="3" data-volume="1"></audio>
+      <audio id="vo-s07" class="clip" src="assets/vo/s07.wav" data-start="42.41" data-duration="7.34" data-track-index="3" data-volume="1"></audio>
+      <audio id="vo-s08" class="clip" src="assets/vo/s08.wav" data-start="51.55" data-duration="4.04" data-track-index="3" data-volume="1"></audio>
+      <audio id="vo-s09" class="clip" src="assets/vo/s09.wav" data-start="57.39" data-duration="9.98" data-track-index="3" data-volume="1"></audio>
+      <audio id="vo-s10" class="clip" src="assets/vo/s10.wav" data-start="69.17" data-duration="5.39" data-track-index="3" data-volume="1"></audio>
+      <audio id="vo-s11" class="clip" src="assets/vo/s11.wav" data-start="76.36" data-duration="8.82" data-track-index="3" data-volume="1"></audio>
+      <audio id="vo-s12" class="clip" src="assets/vo/s12.wav" data-start="86.99" data-duration="6.22" data-track-index="3" data-volume="1"></audio>
+      <audio id="vo-s13" class="clip" src="assets/vo/s13.wav" data-start="95.01" data-duration="8.22" data-track-index="3" data-volume="1"></audio>
+      <audio id="vo-s14" class="clip" src="assets/vo/s14.wav" data-start="105.03" data-duration="8.45" data-track-index="3" data-volume="1"></audio>
+      <audio id="vo-s15" class="clip" src="assets/vo/s15.wav" data-start="115.28" data-duration="5.67" data-track-index="3" data-volume="1"></audio>
+      <audio id="vo-s16" class="clip" src="assets/vo/s16.wav" data-start="122.75" data-duration="7.94" data-track-index="3" data-volume="1"></audio>
+      <audio id="vo-s17" class="clip" src="assets/vo/s17.wav" data-start="133.49" data-duration="7.24" data-track-index="3" data-volume="1"></audio>
+    </div>
+    <script>
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#b1", { x: 0, y: 0 }, { x: 380, y: 220, duration: 149.43, ease: "sine.inOut" }, 0);
+      tl.fromTo("#b2", { x: 0, y: 0 }, { x: -340, y: 300, duration: 149.43, ease: "sine.inOut" }, 0);
+      tl.fromTo("#b3", { x: 0, y: 0 }, { x: -420, y: -260, duration: 149.43, ease: "sine.inOut" }, 0);
+      tl.fromTo("#b4", { x: 0, y: 0 }, { x: 300, y: -200, duration: 149.43, ease: "sine.inOut" }, 0);
+      tl.fromTo("#chrome-in", { opacity: 0 }, { opacity: 1, duration: .8 }, 5.00);
+      tl.fromTo("#prog", { scaleX: 0 }, { scaleX: 1, duration: 137.43, ease: "none" }, 5.00);
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>

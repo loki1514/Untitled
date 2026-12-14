@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <title>GAME — intro</title>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1920px; height: 1080px; overflow: hidden; background: #F6F7FB; }
+      #root { position: relative; width: 100%; height: 100%; background: #F6F7FB; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="48.0" data-width="1920" data-height="1080">
+      <div id="bg" data-layout-ignore style="position:absolute;inset:0;background:#F6F7FB;overflow:hidden"><div id="b1" style="position:absolute;left:-260px;top:-300px;width:1000px;height:1000px;border-radius:50%;background:#9DB8FF;filter:blur(150px);opacity:.55"></div><div id="b2" style="position:absolute;left:1150px;top:-240px;width:950px;height:950px;border-radius:50%;background:#C6B5FF;filter:blur(150px);opacity:.55"></div><div id="b3" style="position:absolute;left:880px;top:560px;width:1000px;height:1000px;border-radius:50%;background:#FFD3B8;filter:blur(150px);opacity:.5"></div><div id="b4" style="position:absolute;left:-160px;top:620px;width:900px;height:900px;border-radius:50%;background:#FFE3A1;filter:blur(150px);opacity:.5"></div><div style="position:absolute;inset:0;background:radial-gradient(ellipse at 50% 45%,rgba(246,247,251,.55),rgba(246,247,251,0) 70%)"></div></div>
+      <div id="i1" data-composition-id="i1" data-composition-src="compositions/i1.html" data-start="0.00" data-duration="6.00" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="i2" data-composition-id="i2" data-composition-src="compositions/i2.html" data-start="6.00" data-duration="12.00" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="i3" data-composition-id="i3" data-composition-src="compositions/i3.html" data-start="18.00" data-duration="10.00" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="i4" data-composition-id="i4" data-composition-src="compositions/i4.html" data-start="28.00" data-duration="12.00" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="i5" data-composition-id="i5" data-composition-src="compositions/i5.html" data-start="40.00" data-duration="8.00" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+
+      <audio id="bed0" class="clip" src="assets/sfx/bed.mp3" data-start="2.6" data-duration="45.40" data-track-index="4" data-volume="0.55" data-fade-in="2.5" data-fade-out="3.0"></audio>
+      <audio id="fx-0" class="clip" src="assets/sfx/pop.mp3" data-start="1.00" data-duration="0.60" data-track-index="5" data-volume="0.35"></audio>
+      <audio id="fx-1" class="clip" src="assets/sfx/marker.mp3" data-start="6.15" data-duration="1.20" data-track-index="5" data-volume="0.3"></audio>
+      <audio id="fx-2" class="clip" src="assets/sfx/marker2.mp3" data-start="9.15" data-duration="1.48" data-track-index="5" data-volume="0.3"></audio>
+      <audio id="fx-3" class="clip" src="assets/sfx/marker.mp3" data-start="12.15" data-duration="1.20" data-track-index="5" data-volume="0.3"></audio>
+      <audio id="fx-4" class="clip" src="assets/sfx/marker2.mp3" data-start="15.15" data-duration="1.48" data-track-index="5" data-volume="0.3"></audio>
+      <audio id="fx-5" class="clip" src="assets/sfx/page.mp3" data-start="18.10" data-duration="1.00" data-track-index="5" data-volume="0.3"></audio>
+      <audio id="fx-6" class="clip" src="assets/sfx/pop.mp3" data-start="29.60" data-duration="0.60" data-track-index="5" data-volume="0.3"></audio>
+      <audio id="fx-7" class="clip" src="assets/sfx/pop.mp3" data-start="31.10" data-duration="0.60" data-track-index="5" data-volume="0.3"></audio>
+      <audio id="fx-8" class="clip" src="assets/sfx/pop.mp3" data-start="32.60" data-duration="0.60" data-track-index="5" data-volume="0.3"></audio>
+      <audio id="fx-9" class="clip" src="assets/sfx/pop.mp3" data-start="34.10" data-duration="0.60" data-track-index="5" data-volume="0.3"></audio>
+      <audio id="fx-10" class="clip" src="assets/sfx/pop.mp3" data-start="35.60" data-duration="0.60" data-track-index="5" data-volume="0.3"></audio>
+      <audio id="fx-11" class="clip" src="assets/sfx/pop.mp3" data-start="37.10" data-duration="0.60" data-track-index="5" data-volume="0.3"></audio>
+      <audio id="fx-12" class="clip" src="assets/sfx/whoosh.mp3" data-start="40.20" data-duration="1.00" data-track-index="5" data-volume="0.35"></audio>
+    </div>
+    <script>
+      const tl = gsap.timeline({ paused: true }); tl.fromTo("#b1", { x: 0, y: 0 }, { x: 360, y: 200, duration: 48.0, ease: "sine.inOut" }, 0); tl.fromTo("#b2", { x: 0, y: 0 }, { x: -320, y: 280, duration: 48.0, ease: "sine.inOut" }, 0); tl.fromTo("#b3", { x: 0, y: 0 }, { x: -400, y: -240, duration: 48.0, ease: "sine.inOut" }, 0); tl.fromTo("#b4", { x: 0, y: 0 }, { x: 280, y: -180, duration: 48.0, ease: "sine.inOut" }, 0); window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>

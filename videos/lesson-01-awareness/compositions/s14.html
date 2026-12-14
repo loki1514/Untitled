@@ -1,0 +1,66 @@
+<template>
+  <style>
+#root{position:absolute;inset:0;font-family:Inter,sans-serif;color:#0B1530;}
+.ey{font-size:28px;letter-spacing:.16em;text-transform:uppercase;color:#4A5470;font-weight:400}
+.h1{font-size:112px;line-height:1.0;letter-spacing:-.045em;font-weight:700}
+.h2{font-size:76px;line-height:1.05;letter-spacing:-.035em;font-weight:700}
+.lead{font-size:40px;line-height:1.35;color:#3A4562;letter-spacing:-.01em}
+.serif{font-family:'Playfair Display',serif;font-style:italic;font-weight:400;letter-spacing:-.01em}
+.glass{background:rgba(255,255,255,.62);border:1.5px solid rgba(255,255,255,.85);border-radius:36px;
+ box-shadow:inset 0 2px 0 rgba(255,255,255,.95),0 2px 4px rgba(11,21,48,.04),0 30px 80px -30px rgba(11,21,48,.28)}
+.center{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.src{position:absolute;left:160px;bottom:110px;font-size:28px;color:#4A5470;letter-spacing:.01em}
+</style>
+  <div id="root" data-composition-id="s14" data-width="1920" data-height="1080">
+    <div id="s14-wrap" style="position:absolute;inset:0">
+
+      <div class="h2" id="s14-h" style="position:absolute;left:180px;top:220px">Six weeks. <span class="serif" style="font-weight:400">Six moves.</span></div>
+      
+        <div id="s14-t0" style="position:absolute;left:180px;top:470px;width:240px;text-align:center">
+          <div style="width:200px;height:200px;margin:0 auto;border-radius:52px;background:#F5A524;color:#fff;display:flex;align-items:center;justify-content:center;font-family:'Playfair Display',serif;font-weight:700;font-size:120px;box-shadow:0 30px 60px -26px #F5A524">A</div>
+          <div style="font-size:34px;font-weight:700;margin-top:28px;letter-spacing:-.02em">Awareness</div>
+          <div style="font-size:28px;color:#4A5470;margin-top:6px;letter-spacing:.14em">WEEK 1</div>
+        </div>
+        <div id="s14-t1" style="position:absolute;left:450px;top:470px;width:240px;text-align:center">
+          <div style="width:200px;height:200px;margin:0 auto;border-radius:52px;background:#2BB673;color:#fff;display:flex;align-items:center;justify-content:center;font-family:'Playfair Display',serif;font-weight:700;font-size:120px;box-shadow:0 30px 60px -26px #2BB673">N</div>
+          <div style="font-size:34px;font-weight:700;margin-top:28px;letter-spacing:-.02em">Nurture</div>
+          <div style="font-size:28px;color:#4A5470;margin-top:6px;letter-spacing:.14em">WEEK 2</div>
+        </div>
+        <div id="s14-t2" style="position:absolute;left:720px;top:470px;width:240px;text-align:center">
+          <div style="width:200px;height:200px;margin:0 auto;border-radius:52px;background:#2F9BD6;color:#fff;display:flex;align-items:center;justify-content:center;font-family:'Playfair Display',serif;font-weight:700;font-size:120px;box-shadow:0 30px 60px -26px #2F9BD6">I</div>
+          <div style="font-size:34px;font-weight:700;margin-top:28px;letter-spacing:-.02em">Interest</div>
+          <div style="font-size:28px;color:#4A5470;margin-top:6px;letter-spacing:.14em">WEEK 3</div>
+        </div>
+        <div id="s14-t3" style="position:absolute;left:990px;top:470px;width:240px;text-align:center">
+          <div style="width:200px;height:200px;margin:0 auto;border-radius:52px;background:#E5484D;color:#fff;display:flex;align-items:center;justify-content:center;font-family:'Playfair Display',serif;font-weight:700;font-size:120px;box-shadow:0 30px 60px -26px #E5484D">D</div>
+          <div style="font-size:34px;font-weight:700;margin-top:28px;letter-spacing:-.02em">Desire</div>
+          <div style="font-size:28px;color:#4A5470;margin-top:6px;letter-spacing:.14em">WEEK 4</div>
+        </div>
+        <div id="s14-t4" style="position:absolute;left:1260px;top:470px;width:240px;text-align:center">
+          <div style="width:200px;height:200px;margin:0 auto;border-radius:52px;background:#7C5CFF;color:#fff;display:flex;align-items:center;justify-content:center;font-family:'Playfair Display',serif;font-weight:700;font-size:120px;box-shadow:0 30px 60px -26px #7C5CFF">E</div>
+          <div style="font-size:34px;font-weight:700;margin-top:28px;letter-spacing:-.02em">Expertise</div>
+          <div style="font-size:28px;color:#4A5470;margin-top:6px;letter-spacing:.14em">WEEK 5</div>
+        </div>
+        <div id="s14-t5" style="position:absolute;left:1530px;top:470px;width:240px;text-align:center">
+          <div style="width:200px;height:200px;margin:0 auto;border-radius:52px;background:#14235C;color:#fff;display:flex;align-items:center;justify-content:center;font-family:'Playfair Display',serif;font-weight:700;font-size:120px;box-shadow:0 30px 60px -26px #14235C">A</div>
+          <div style="font-size:34px;font-weight:700;margin-top:28px;letter-spacing:-.02em">Action</div>
+          <div style="font-size:28px;color:#4A5470;margin-top:6px;letter-spacing:.14em">WEEK 6</div>
+        </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const W = "#s14-wrap";
+    tl.fromTo(W, { opacity: 0, filter: "blur(14px)", y: 26 }, { opacity: 1, filter: "blur(0px)", y: 0, duration: 0.9, ease: "expo.out" }, 0);
+    tl.fromTo("#s14-h", { opacity: 0, y: 40, filter: "blur(10px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 1.0, ease: "expo.out" }, 0.7);
+    tl.fromTo("#s14-t0", { opacity: 0, y: 60, scale: .8 }, { opacity: 1, y: 0, scale: 1, duration: .9, ease: "back.out(1.5)" }, 4.74);
+    tl.fromTo("#s14-t1", { opacity: 0, y: 60, scale: .8 }, { opacity: 1, y: 0, scale: 1, duration: .9, ease: "back.out(1.5)" }, 5.52);
+    tl.fromTo("#s14-t2", { opacity: 0, y: 60, scale: .8 }, { opacity: 1, y: 0, scale: 1, duration: .9, ease: "back.out(1.5)" }, 6.16);
+    tl.fromTo("#s14-t3", { opacity: 0, y: 60, scale: .8 }, { opacity: 1, y: 0, scale: 1, duration: .9, ease: "back.out(1.5)" }, 6.87);
+    tl.fromTo("#s14-t4", { opacity: 0, y: 60, scale: .8 }, { opacity: 1, y: 0, scale: 1, duration: .9, ease: "back.out(1.5)" }, 7.44);
+    tl.fromTo("#s14-t5", { opacity: 0, y: 60, scale: .8 }, { opacity: 1, y: 0, scale: 1, duration: .9, ease: "back.out(1.5)" }, 8.50);
+
+    tl.to(W, { opacity: 0, filter: "blur(14px)", y: -18, duration: 0.55, ease: "power2.in" }, 9.65);
+    window.__timelines["s14"] = tl;
+  </script>
+</template>

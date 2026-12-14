@@ -1,0 +1,73 @@
+<template>
+  <style>
+    @font-face { font-family: "Caveat"; src: url("assets/fonts/Caveat-700-latin.woff2") format("woff2"); font-weight: 700; font-display: block; }
+    #root { position: absolute; inset: 0; overflow: hidden; font-family: Inter, sans-serif; color: #1B2A5E; }
+    #b08-ground { position: absolute; inset: 0; background: #F4EFE4; }
+    #b08-wrap { position: absolute; inset: 0; transform-origin: 50% 50%; }
+    .ink path, path.ink { fill: none; stroke: #1B2A5E; stroke-width: 4.5; stroke-linecap: round; stroke-linejoin: round; }
+    .ink .mk, path.mk { stroke: none !important; }
+    .thin path { stroke-width: 3; }
+    .far path { stroke: rgba(27,42,94,.28); stroke-width: 3.5; }
+    .accent, path.accent { stroke: #E5484D !important; stroke-width: 6 !important; fill: none; }
+    .mk { mix-blend-mode: multiply; opacity: .92; }
+    .hand { font-family: "Caveat", cursive; font-weight: 700; }
+    .src { position: absolute; left: 96px; bottom: 54px; font-size: 28px; color: #4A5470; letter-spacing: .01em; }
+    .tag { position: absolute; left: 96px; top: 64px; font-size: 28px; letter-spacing: .16em; color: #4A5470; text-transform: uppercase; }
+    svg.stage { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; overflow: visible; }
+    
+  </style>
+  <div id="root" data-composition-id="b08" data-width="1920" data-height="1080">
+    <div id="b08-ground"></div>
+    <div id="b08-wrap" data-layout-allow-overflow>
+      <div id="b08-cam" style="position:absolute;inset:0;transform-origin:50% 50%">
+      <svg class="stage" viewBox="0 0 1920 1080"><g id="rd" class="ink"><path id="rd-p" d="M140 460 C 540 340, 1180 600, 1780 420" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/></g><g id="mk0" class="ink" style="opacity:0"><path d="M330.9 346.7 Q328.4 389.4 329.5 432.5"/><path class="mk" d="M330 350 l50 14 l-50 14 Z" fill="#2F9BD6" stroke="none"/></g><g id="mk1" class="ink" style="opacity:0"><path d="M900.0 407.1 Q898.8 451.1 900.6 494.0"/><path class="mk" d="M900 410 l50 14 l-50 14 Z" fill="#2BB673" stroke="none"/></g><g id="mk2" class="ink" style="opacity:0"><path d="M1600.1 356.0 Q1600.4 398.6 1600.4 443.8"/><path class="mk" d="M1600 360 l50 14 l-50 14 Z" fill="#F5A524" stroke="none"/></g><g id="st0" class="ink"><path class="mk" d="M1180 820 h96 v-70 h-96 Z" fill="#F5A524" stroke="none"/><path d="M1177.0 749.8 Q1229.7 747.7 1278.5 749.5 M1275.4 746.9 Q1277.2 785.6 1275.5 823.1 M1279.6 819.4 Q1229.7 819.0 1177.0 820.6 M1179.6 823.6 Q1178.9 785.6 1179.2 746.0"/><path d="M1168.3 752.5 Q1179.7 736.1 1187.7 717.0 M1182.9 719.6 Q1228.4 720.4 1273.2 720.4 M1268.9 716.6 Q1278.7 736.1 1286.7 752.7"/></g><g id="st1" class="ink"><path class="mk" d="M1310 820 h96 v-70 h-96 Z" fill="#F5A524" stroke="none"/><path d="M1307.8 750.6 Q1360.4 747.8 1408.4 750.6 M1405.5 747.2 Q1403.9 787.1 1406.7 822.1 M1408.4 819.4 Q1356.5 819.9 1307.0 819.0 M1310.3 823.1 Q1310.6 786.6 1309.2 747.9"/><path d="M1297.9 752.6 Q1308.8 734.5 1317.9 717.1 M1313.8 719.8 Q1358.0 718.2 1402.8 719.4 M1398.1 717.6 Q1407.2 733.3 1417.9 753.2"/></g><g id="st2" class="ink"><path class="mk" d="M1440 820 h96 v-70 h-96 Z" fill="#F5A524" stroke="none"/><path d="M1437.5 749.8 Q1490.3 752.3 1539.7 750.9 M1536.9 747.3 Q1534.7 786.5 1536.7 822.9 M1539.6 820.7 Q1490.3 818.2 1437.9 820.2 M1439.1 822.5 Q1438.5 783.6 1440.2 747.0"/><path d="M1428.6 752.8 Q1438.2 735.0 1448.2 716.5 M1443.2 719.2 Q1489.6 719.0 1533.7 720.5 M1528.8 717.8 Q1537.2 735.4 1547.0 753.1"/></g><g id="st3" class="ink"><path class="mk" d="M1570 820 h96 v-70 h-96 Z" fill="#F5A524" stroke="none"/><path d="M1567.9 750.7 Q1620.0 749.1 1668.5 749.3 M1665.7 746.2 Q1666.7 786.6 1666.8 823.2 M1669.8 820.5 Q1618.8 820.8 1567.7 820.0 M1570.0 822.8 Q1568.1 785.9 1569.3 747.9"/><path d="M1558.3 753.1 Q1568.9 733.2 1577.3 716.5 M1572.4 720.5 Q1618.2 721.5 1663.5 719.2 M1657.9 716.5 Q1666.0 734.4 1678.2 752.3"/></g><g id="st4" class="ink"><path class="mk" d="M1700 820 h96 v-70 h-96 Z" fill="#F5A524" stroke="none"/><path d="M1696.9 750.8 Q1746.3 751.1 1799.7 751.0 M1796.0 746.5 Q1798.2 782.9 1796.7 822.7 M1798.0 820.9 Q1748.9 821.2 1697.4 820.8 M1699.7 822.8 Q1701.3 783.7 1699.9 746.4"/><path d="M1689.3 752.7 Q1698.4 733.1 1708.1 717.5 M1702.4 720.7 Q1747.0 718.0 1793.6 719.5 M1788.9 716.9 Q1797.8 734.3 1806.8 753.4"/></g></svg>
+      
+  <div class="tag" id="b08-tag" style="opacity:0">How long it really takes</div>
+  <div id="m1" class="hand" style="position:absolute;left:370px;top:240px;font-size:52px;opacity:0">Months 0–2<br/><span style="font-size:40px;color:#4A5470">a spot + the papers</span></div>
+  <div id="m2" class="hand" style="position:absolute;left:820px;top:520px;font-size:52px;opacity:0">Months 2–6<br/><span style="font-size:40px;color:#4A5470">which hours sell, which waste milk</span></div>
+  <div id="m3" class="hand" style="position:absolute;left:1640px;top:250px;font-size:52px;opacity:0">Then:<br/><span style="font-size:40px;color:#4A5470">break-even?</span></div>
+  <div id="stat" style="position:absolute;left:220px;top:760px;width:900px;font-size:40px;line-height:1.3;opacity:0"><b style="font-size:76px;letter-spacing:-.03em">~1 in 5</b><br/>new businesses close within their first year</div>
+  <div class="src" id="b08-src" style="opacity:0">Source · US Bureau of Labor Statistics, business survival (79.6% survive year 1). India does not track survival of micro stalls.</div>
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    
+    window.hwOnUpdate = function (tl, fn) {
+      if (!tl.__hwRenders) { tl.__hwRenders = []; tl.eventCallback("onUpdate", function () { for (var i = 0; i < tl.__hwRenders.length; i++) tl.__hwRenders[i](); }); }
+      tl.__hwRenders.push(fn); fn();
+    };
+    window.hwHash = function (n, seed) { var x = Math.sin(n * 127.1 + (seed || 1) * 311.7) * 43758.5453; return (x - Math.floor(x)) * 2 - 1; };
+    window.hwBoil = function (tl, target, o) {
+      o = o || {}; var amp = o.amp ?? 1.6, rot = o.rot ?? .5, drop = o.frameDrop || 3, seed = o.seed || 1;
+      var els = gsap.utils.toArray(target);
+      hwOnUpdate(tl, function () {
+        var step = Math.floor((tl.time() * 30) / drop);
+        for (var i = 0; i < els.length; i++) gsap.set(els[i], { x: hwHash(step * 3 + i * 97, seed) * amp, y: hwHash(step * 3 + 1 + i * 97, seed) * amp, rotation: hwHash(step * 3 + 2 + i * 97, seed) * rot });
+      });
+    };
+    tl.fromTo("#b08-wrap", { opacity: 0, filter: "blur(10px)" }, { opacity: 1, filter: "blur(0px)", duration: .45, ease: "power2.out" }, 0);
+    tl.fromTo("#b08-cam", { scale: 1 }, { scale: 1.03, duration: 24.02, ease: "none" }, 0);
+        tl.fromTo("#b08-tag", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.6, ease: "expo.out" }, 0.30);
+    tl.fromTo("#rd-p", { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 2.4, ease: "power1.inOut" }, 0.81);
+    tl.fromTo("#mk0", { opacity: 0, scale: .4 }, { opacity: 1, scale: 1, duration: .4, ease: "back.out(2)" }, 2.28);
+    tl.fromTo("#m1", { clipPath: "inset(-20% 100% -20% 0)", opacity: 1 }, { clipPath: "inset(-20% 0% -20% 0)", opacity: 1, duration: 0.8, ease: "power1.inOut" }, 2.48);
+    tl.fromTo("#mk1", { opacity: 0, scale: .4 }, { opacity: 1, scale: 1, duration: .4, ease: "back.out(2)" }, 5.64);
+    tl.fromTo("#m2", { clipPath: "inset(-20% 100% -20% 0)", opacity: 1 }, { clipPath: "inset(-20% 0% -20% 0)", opacity: 1, duration: 0.8, ease: "power1.inOut" }, 5.84);
+    tl.fromTo("#mk2", { opacity: 0, scale: .4 }, { opacity: 1, scale: 1, duration: .4, ease: "back.out(2)" }, 9.65);
+    tl.fromTo("#m3", { clipPath: "inset(-20% 100% -20% 0)", opacity: 1 }, { clipPath: "inset(-20% 0% -20% 0)", opacity: 1, duration: 0.7, ease: "power1.inOut" }, 9.85);
+    tl.fromTo("[id^=st]", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: .4, stagger: .1, ease: "back.out(2)" }, 10.65);
+    tl.fromTo("#stat", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.5, ease: "expo.out" }, 14.67);
+    tl.to("#st4", { opacity: .15, filter: "grayscale(1)", duration: .6 }, 16.84);
+    tl.fromTo("#b08-src", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.5, ease: "expo.out" }, 10.65);
+    tl.fromTo("#st0", { x: 0 }, { x: 0, duration: .01 }, 0);
+        hwBoil(tl, "#st0", { amp: 1.4, rot: 0.5, seed: 120 });
+    hwBoil(tl, "#st1", { amp: 1.4, rot: 0.5, seed: 121 });
+    hwBoil(tl, "#st2", { amp: 1.4, rot: 0.5, seed: 122 });
+    hwBoil(tl, "#st3", { amp: 1.4, rot: 0.5, seed: 123 });
+    hwBoil(tl, "#st4", { amp: 1.4, rot: 0.5, seed: 124 });
+    tl.to("#b08-wrap", { opacity: 0, filter: "blur(8px)", duration: .22, ease: "power2.in" }, 23.78);
+    window.__timelines["b08"] = tl;
+  </script>
+</template>

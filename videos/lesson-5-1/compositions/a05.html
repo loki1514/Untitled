@@ -1,0 +1,74 @@
+<template>
+  <style>
+    @font-face { font-family: "Caveat"; src: url("assets/fonts/Caveat-700-latin.woff2") format("woff2"); font-weight: 700; font-display: block; }
+    #root { position: absolute; inset: 0; overflow: hidden; font-family: Inter, sans-serif; color: #1B2A5E; }
+    #a05-ground { position: absolute; inset: 0; background: #F4EFE4; }
+    #a05-wrap { position: absolute; inset: 0; transform-origin: 50% 50%; }
+    .ink path, path.ink { fill: none; stroke: #1B2A5E; stroke-width: 4.5; stroke-linecap: round; stroke-linejoin: round; }
+    .ink .mk, path.mk { stroke: none !important; }
+    .thin path { stroke-width: 3; }
+    .far path { stroke: rgba(27,42,94,.28); stroke-width: 3.5; }
+    .accent, path.accent { stroke: #E5484D !important; stroke-width: 6 !important; fill: none; }
+    .mk { mix-blend-mode: multiply; opacity: .92; }
+    .hand { font-family: "Caveat", cursive; font-weight: 700; }
+    .src { position: absolute; left: 96px; bottom: 54px; font-size: 28px; color: #4A5470; letter-spacing: .01em; }
+    .tag { position: absolute; left: 96px; top: 64px; font-size: 28px; letter-spacing: .16em; color: #4A5470; text-transform: uppercase; }
+    svg.stage { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; overflow: visible; }
+    
+  </style>
+  <div id="root" data-composition-id="a05" data-width="1920" data-height="1080">
+    <div id="a05-ground"></div>
+    <div id="a05-wrap" data-layout-allow-overflow>
+      <div id="a05-cam" style="position:absolute;inset:0;transform-origin:50% 50%">
+      <svg class="stage" viewBox="0 0 1920 1080"><g id="tally" class="ink"><path class="mk" d="M574.1 273.4 Q577.9 300.0 572.6 325.8 Q567.3 351.7 551.2 372.9 Q535.1 394.1 510.7 404.8 Q486.4 415.5 460.0 415.5 Q433.6 415.6 408.4 406.0 Q383.1 396.4 366.1 374.9 Q349.2 353.4 342.8 326.7 Q336.5 300.0 345.7 274.7 Q354.8 249.3 370.3 228.2 Q385.8 207.0 409.2 193.6 Q432.7 180.2 459.4 182.9 Q486.1 185.6 511.4 194.7 Q536.6 203.9 553.5 225.4 Q570.3 246.9 574.1 273.4" fill="#C9D3E8" stroke="none" transform="translate(7 5)"/><path d="M380 260 h160 v70 h-160 Z" fill="#FFFFFF" stroke="none"/><path d="M572.9 274.4 Q579.4 300.0 573.7 326.0 Q567.9 352.0 552.1 373.9 Q536.3 395.7 511.1 404.6 Q485.9 413.5 459.5 415.6 Q433.1 417.7 408.8 406.2 Q384.5 394.7 367.6 373.7 Q350.6 352.7 343.7 326.3 Q336.7 300.0 343.6 273.6 Q350.5 247.3 368.6 227.7 Q386.7 208.0 409.9 195.1 Q433.1 182.1 460.2 181.5 Q487.2 180.8 511.4 193.0 Q535.5 205.3 551.0 227.0 Q566.4 248.8 572.9 274.4" /><path d="M377.2 259.2 Q461.8 261.8 542.9 260.6 M540.3 257.3 Q542.1 293.6 539.7 332.6 M543.2 329.1 Q458.2 331.9 377.0 329.7 M380.2 333.5 Q380.8 295.4 380.6 257.4" /><path d="M433.1 130.9 Q459.4 131.4 487.4 129.4 M484.4 126.6 Q485.4 154.6 483.4 183.5 M486.5 180.2 Q461.3 181.5 432.4 179.8 M435.7 183.2 Q436.7 154.7 435.6 127.6" /><path d="M459.8 176.6 Q458.7 188.5 460.7 200.7" /></g><g id="bar"><path id="bar-fill" class="mk" d="M260 560 h1400 v130 h-1400 Z" fill="#E3A42B" stroke="none"/></g><g class="ink" id="bar-ink"><path d="M258.0 559.2 Q961.8 560.2 1663.2 561.0 M1660.8 556.7 Q1661.0 624.1 1659.3 692.3 M1663.5 689.2 Q961.5 688.4 257.1 689.0 M260.7 693.6 Q260.7 625.0 260.9 557.5"/></g><g id="ch-rent"><path d="M1444 560 h216 v130 h-216 Z" fill="#2F9BD6" stroke="none"/><text x="1552" y="750" text-anchor="middle" class="hand" font-size="40" fill="#1B2A5E">Rent</text></g><g id="ch-helper"><path d="M1185 560 h259 v130 h-259 Z" fill="#7C5CFF" stroke="none"/><text x="1315" y="750" text-anchor="middle" class="hand" font-size="40" fill="#1B2A5E">Helper</text></g><g id="ch-misc"><path d="M1121 560 h65 v130 h-65 Z" fill="#9AA2B8" stroke="none"/><text x="1153" y="750" text-anchor="middle" class="hand" font-size="40" fill="#1B2A5E">Other</text></g></svg>
+      
+  <div id="a05-tag" class="tag" style="opacity:0">A steady month · 300 cups a day</div>
+  <div id="tally-n" style="position:absolute;left:400px;top:272px;width:120px;text-align:center;font-size:44px;font-weight:700" class="tnum">0</div>
+  <div id="day-eq" class="hand" style="position:absolute;left:660px;top:230px;font-size:76px;opacity:0">₹7.21 × 300 ≈ <span style="color:#2BB673">₹2,160</span> a day</div>
+  <div id="m-lab" style="position:absolute;left:260px;top:490px;font-size:36px;color:#4A5470;opacity:0">After ingredients, a month brings in <b style="color:#1B2A5E">₹64,890</b></div>
+  <div id="keep" style="position:absolute;left:260px;top:850px;font-size:88px;font-weight:700;letter-spacing:-.04em;opacity:0">≈ ₹39,900 <span class="hand" style="font-weight:700;font-size:70px;color:#E5484D">for 12 hours a day</span></div>
+  <div class="src" id="a05-src" style="opacity:0">Worked example · rent: Bengaluru kiosk asking rent · helper wage assumed · owner's own time unpaid</div>
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    
+    window.hwOnUpdate = function (tl, fn) {
+      if (!tl.__hwRenders) { tl.__hwRenders = []; tl.eventCallback("onUpdate", function () { for (var i = 0; i < tl.__hwRenders.length; i++) tl.__hwRenders[i](); }); }
+      tl.__hwRenders.push(fn); fn();
+    };
+    window.hwHash = function (n, seed) { var x = Math.sin(n * 127.1 + (seed || 1) * 311.7) * 43758.5453; return (x - Math.floor(x)) * 2 - 1; };
+    window.hwBoil = function (tl, target, o) {
+      o = o || {}; var amp = o.amp ?? 1.6, rot = o.rot ?? .5, drop = o.frameDrop || 3, seed = o.seed || 1;
+      var els = gsap.utils.toArray(target);
+      hwOnUpdate(tl, function () {
+        var step = Math.floor((tl.time() * 30) / drop);
+        for (var i = 0; i < els.length; i++) gsap.set(els[i], { x: hwHash(step * 3 + i * 97, seed) * amp, y: hwHash(step * 3 + 1 + i * 97, seed) * amp, rotation: hwHash(step * 3 + 2 + i * 97, seed) * rot });
+      });
+    };
+    tl.set("#a05-wrap", { opacity: 1 }, 0);
+    tl.fromTo("#a05-cam", { scale: 1 }, { scale: 1.03, duration: 33.50, ease: "none" }, 0);
+        tl.fromTo("#a05-tag", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.7, ease: "expo.out" }, 0.30);
+    tl.fromTo("#tally", { opacity: 0, scale: .8, transformOrigin: "460px 300px" }, { opacity: 1, scale: 1, duration: .5, ease: "back.out(1.6)" }, .3);
+    const c215299 = { v: 0 }; tl.fromTo(c215299, { v: 0 }, { v: 300, duration: 1.4, ease: "expo.out", onUpdate: function () { const o = c215299; document.querySelector("#tally-n").textContent = "" + Math.round(o.v).toLocaleString('en-IN') + ""; } }, 2.95);
+    tl.fromTo("#day-eq", { clipPath: "inset(-20% 100% -20% 0)", opacity: 1 }, { clipPath: "inset(-20% 0% -20% 0)", opacity: 1, duration: 0.9, ease: "power1.inOut" }, 4.88);
+    tl.fromTo("#m-lab", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.5, ease: "expo.out" }, 11.49);
+    tl.fromTo("#bar-fill", { clipPath: "inset(0 100% 0 0)" }, { clipPath: "inset(0 0% 0 0)", duration: 1.0, ease: "power2.out" }, 11.69);
+    tl.fromTo("#bar-ink", { opacity: 0 }, { opacity: 1, duration: .3 }, 11.69);
+    tl.fromTo("#ch-rent", { opacity: 0, y: 0 }, { opacity: 1, duration: .35 }, 13.98);
+    tl.fromTo("#ch-helper", { opacity: 0, y: 0 }, { opacity: 1, duration: .35 }, 15.06);
+    tl.fromTo("#ch-misc", { opacity: 0, y: 0 }, { opacity: 1, duration: .35 }, 16.43);
+    tl.to("#ch-rent", { y: 180 + 0 * 30, rotation: 8, opacity: 0, duration: .7, ease: "power3.in" }, 21.95);
+    tl.to("#ch-helper", { y: 180 + 1 * 30, rotation: 2, opacity: 0, duration: .7, ease: "power3.in" }, 22.07);
+    tl.to("#ch-misc", { y: 180 + 2 * 30, rotation: -4, opacity: 0, duration: .7, ease: "power3.in" }, 22.19);
+    tl.to("#bar-fill", { clipPath: "inset(0 38.5% 0 0)", duration: .8, ease: "power2.inOut" }, 22.25);
+    tl.to("#bar-ink", { clipPath: "inset(-10px 38.5% -10px -10px)", duration: .8, ease: "power2.inOut" }, 22.25);
+    tl.fromTo("#keep", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.6, ease: "expo.out" }, 25.47);
+    tl.fromTo("#a05-src", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.5, ease: "expo.out" }, 14.03);
+        hwBoil(tl, "#tally", { amp: 1.4, rot: 0.4, seed: 71 });
+    hwBoil(tl, "#bar-ink", { amp: 1.0, rot: 0.1, seed: 72 });
+    tl.to("#a05-wrap", { x: -420, filter: "blur(18px)", duration: .22, ease: "power3.in" }, 33.28);
+    window.__timelines["a05"] = tl;
+  </script>
+</template>

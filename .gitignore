@@ -1,0 +1,19 @@
+/*.MOV
+/*.mov
+.DS_Store
+node_modules/
+videos/*/renders/
+videos/*/.hyperframes/
+.claude/settings.local.json
+videos/*/.thumbnails/
+.env
+videos/.env
+videos/*.mp4
+
+# founder source documents: internal, never pushed
+/*.pdf
+/*.pptx
+/*.docx
+/*.MOV
+/*.mov
+/.playwright-mcp/

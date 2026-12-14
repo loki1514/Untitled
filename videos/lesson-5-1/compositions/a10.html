@@ -1,0 +1,80 @@
+<template>
+  <style>
+    @font-face { font-family: "Caveat"; src: url("assets/fonts/Caveat-700-latin.woff2") format("woff2"); font-weight: 700; font-display: block; }
+    #root { position: absolute; inset: 0; overflow: hidden; font-family: Inter, sans-serif; color: #1B2A5E; }
+    #a10-ground { position: absolute; inset: 0; background: #F4EFE4; }
+    #a10-wrap { position: absolute; inset: 0; transform-origin: 50% 50%; }
+    .ink path, path.ink { fill: none; stroke: #1B2A5E; stroke-width: 4.5; stroke-linecap: round; stroke-linejoin: round; }
+    .ink .mk, path.mk { stroke: none !important; }
+    .thin path { stroke-width: 3; }
+    .far path { stroke: rgba(27,42,94,.28); stroke-width: 3.5; }
+    .accent, path.accent { stroke: #E5484D !important; stroke-width: 6 !important; fill: none; }
+    .mk { mix-blend-mode: multiply; opacity: .92; }
+    .hand { font-family: "Caveat", cursive; font-weight: 700; }
+    .src { position: absolute; left: 96px; bottom: 54px; font-size: 28px; color: #4A5470; letter-spacing: .01em; }
+    .tag { position: absolute; left: 96px; top: 64px; font-size: 28px; letter-spacing: .16em; color: #4A5470; text-transform: uppercase; }
+    svg.stage { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; overflow: visible; }
+    
+  </style>
+  <div id="root" data-composition-id="a10" data-width="1920" data-height="1080">
+    <div id="a10-ground"></div>
+    <div id="a10-wrap" data-layout-allow-overflow>
+      <div id="a10-cam" style="position:absolute;inset:0;transform-origin:50% 50%">
+      <svg class="stage" viewBox="0 0 1920 1080"><g id="su-big" style="transform:translate(560px,1020px) scale(2.4)">
+    <g id="sb-w" transform="translate(0 0)"><g id="sb">
+      <g id="sb-body">
+        <path class="mk" d="M-62 -168 L58 -168 L84 0 L-88 0 Z" fill="#F5A524" stroke="none" transform="translate(7 5)"/>
+        <path class="mk" d="M-60 -166 Q10 -120 78 -20 L84 0 L40 0 Q0 -80 -60 -120 Z" fill="#E5484D" stroke="none" style="opacity:.55"/>
+        <g class="ink"><path d="M-65.0 -167.7 Q-0.1 -166.2 60.5 -168.6 M58.5 -171.9 Q71.0 -83.5 84.0 3.7 M87.5 -0.6 Q-2.9 -0.5 -90.5 0.0 M-88.0 2.1 Q-74.6 -84.0 -62.4 -171.4"/>
+          <path d="M-60 -166 Q10 -120 78 -20"/><path d="M-70 -60 Q0 -40 74 -70"/></g>
+      </g>
+      <g id="sb-head">
+        <path class="mk" d="M38.7 -223.7 Q40.7 -214.0 38.7 -204.3 Q36.7 -194.6 30.8 -187.1 Q24.9 -179.7 16.8 -175.8 Q8.7 -171.9 -0.1 -171.6 Q-8.9 -171.3 -16.8 -175.6 Q-24.7 -179.9 -30.4 -187.4 Q-36.1 -194.9 -38.1 -204.4 Q-40.0 -214.0 -38.2 -223.6 Q-36.4 -233.3 -30.9 -241.2 Q-25.4 -249.1 -17.1 -252.9 Q-8.9 -256.8 0.1 -257.2 Q9.0 -257.6 17.1 -253.1 Q25.2 -248.7 30.9 -241.0 Q36.6 -233.4 38.7 -223.7" fill="#E8B48E" stroke="none" transform="translate(4 3)"/>
+        <g class="ink"><path d="M38.0 -223.4 Q40.5 -214.0 38.6 -204.3 Q36.8 -194.5 30.6 -187.4 Q24.5 -180.2 16.7 -175.7 Q8.9 -171.3 -0.1 -170.9 Q-9.0 -170.4 -17.1 -174.9 Q-25.1 -179.4 -30.3 -187.3 Q-35.6 -195.2 -37.7 -204.6 Q-39.8 -214.0 -37.6 -223.4 Q-35.4 -232.8 -30.0 -240.4 Q-24.6 -248.0 -16.7 -252.3 Q-8.8 -256.6 -0.0 -256.4 Q8.7 -256.1 17.1 -252.6 Q25.4 -249.1 30.5 -241.0 Q35.6 -232.9 38.0 -223.4"/>
+          <path d="M-42 -222 Q-36 -266 4 -262 Q44 -258 42 -214"/>
+          <path d="M46.9 -261.5 Q47.7 -258.0 46.6 -254.7 Q45.6 -251.3 43.5 -248.3 Q41.4 -245.3 37.7 -244.0 Q34.0 -242.6 30.0 -242.7 Q26.1 -242.9 22.3 -244.1 Q18.6 -245.2 16.5 -248.3 Q14.4 -251.3 13.3 -254.7 Q12.1 -258.0 13.2 -261.4 Q14.2 -264.8 16.4 -267.8 Q18.6 -270.7 22.2 -272.4 Q25.9 -274.1 30.0 -274.1 Q34.1 -274.1 37.7 -272.4 Q41.3 -270.6 43.7 -267.8 Q46.1 -264.9 46.9 -261.5"/></g>
+        <circle cx="0" cy="-232" r="4" fill="#E5484D"/>
+        <g id="sb-eyes"><circle cx="-14" cy="-216" r="3.8" fill="#1B2A5E"/><circle cx="14" cy="-216" r="3.8" fill="#1B2A5E"/></g>
+        <g id="sb-mouth" class="ink thin"><path d="M-10 -194 Q0 -186 12 -194"/></g>
+      </g>
+      <g id="sb-arm">
+        <g class="ink"><path d="M44 -158 Q86 -120 110 -96"/></g>
+        <g id="sb-kettle"><path class="mk" d="M177.3 -103.3 Q179.0 -96.0 177.7 -88.6 Q176.3 -81.1 170.9 -75.0 Q165.5 -68.8 157.2 -65.9 Q148.9 -63.0 139.9 -62.6 Q130.9 -62.1 123.0 -65.8 Q115.1 -69.5 109.9 -75.5 Q104.7 -81.6 102.3 -88.8 Q99.9 -96.0 102.2 -103.3 Q104.5 -110.5 109.5 -116.8 Q114.6 -123.1 122.7 -126.5 Q130.9 -130.0 139.8 -129.4 Q148.8 -128.8 156.6 -125.4 Q164.4 -122.0 170.0 -116.3 Q175.7 -110.6 177.3 -103.3" fill="#C9D3E8" stroke="none"/>
+          <g class="ink"><path d="M178.6 -103.5 Q180.5 -96.0 178.8 -88.4 Q177.1 -80.8 171.4 -74.8 Q165.6 -68.7 157.2 -66.0 Q148.8 -63.3 139.9 -62.8 Q131.0 -62.4 123.2 -66.1 Q115.5 -69.8 109.6 -75.5 Q103.8 -81.2 101.5 -88.6 Q99.3 -96.0 101.7 -103.3 Q104.1 -110.7 109.9 -116.2 Q115.8 -121.8 123.3 -125.9 Q130.9 -130.0 140.0 -130.0 Q149.1 -130.0 157.3 -126.5 Q165.4 -123.1 171.1 -117.1 Q176.8 -111.1 178.6 -103.5"/><path d="M178 -104 L214 -128"/><path d="M110 -124 Q140 -150 170 -124"/></g></g>
+      </g>
+    </g></g></g><g id="bub-w" style="opacity:0"><g id="bub" class="ink"><path class="mk" d="M1770.3 339.5 Q1774.5 380.0 1770.5 420.6 Q1766.5 461.2 1715.2 491.6 Q1663.8 522.0 1612.3 551.0 Q1560.8 579.9 1490.1 597.7 Q1419.4 615.4 1341.0 612.4 Q1262.6 609.3 1192.0 593.7 Q1121.3 578.0 1058.5 554.5 Q995.7 531.0 958.5 495.3 Q921.3 459.7 902.9 419.8 Q884.5 380.0 912.5 342.0 Q940.5 304.0 975.0 269.5 Q1009.5 235.1 1064.5 207.7 Q1119.5 180.3 1192.2 168.8 Q1264.9 157.2 1340.0 157.2 Q1415.1 157.3 1484.9 171.4 Q1554.7 185.6 1613.0 210.1 Q1671.3 234.7 1718.7 266.8 Q1766.2 298.9 1770.3 339.5" fill="#FFFFFF" stroke="none"/><path d="M1771.2 341.5 Q1797.3 380.0 1777.3 419.7 Q1757.3 459.4 1720.6 495.1 Q1683.9 530.8 1620.2 553.4 Q1556.4 576.0 1485.1 587.2 Q1413.7 598.4 1338.7 602.2 Q1263.8 605.9 1195.5 589.3 Q1127.1 572.7 1061.8 551.7 Q996.5 530.7 967.2 493.6 Q937.8 456.5 922.8 418.3 Q907.7 380.0 911.4 339.6 Q915.0 299.1 957.4 265.0 Q999.8 230.8 1063.7 209.3 Q1127.6 187.7 1195.9 171.4 Q1264.2 155.2 1339.9 155.3 Q1415.7 155.5 1491.5 164.9 Q1567.2 174.3 1624.0 202.4 Q1680.7 230.5 1712.9 266.7 Q1745.1 302.9 1771.2 341.5"/><path d="M960 520 L880 600 L1010 560"/></g></g></svg>
+      
+  <div id="qa" class="hand" style="position:absolute;left:1000px;top:250px;width:700px;font-size:70px;line-height:1.05;opacity:0">"The numbers were the easy part.</div>
+  <div id="qb" class="hand" style="position:absolute;left:1000px;top:400px;width:720px;font-size:70px;line-height:1.05;color:#E5484D;opacity:0">The first six months almost finished me."</div>
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    
+    window.hwOnUpdate = function (tl, fn) {
+      if (!tl.__hwRenders) { tl.__hwRenders = []; tl.eventCallback("onUpdate", function () { for (var i = 0; i < tl.__hwRenders.length; i++) tl.__hwRenders[i](); }); }
+      tl.__hwRenders.push(fn); fn();
+    };
+    window.hwHash = function (n, seed) { var x = Math.sin(n * 127.1 + (seed || 1) * 311.7) * 43758.5453; return (x - Math.floor(x)) * 2 - 1; };
+    window.hwBoil = function (tl, target, o) {
+      o = o || {}; var amp = o.amp ?? 1.6, rot = o.rot ?? .5, drop = o.frameDrop || 3, seed = o.seed || 1;
+      var els = gsap.utils.toArray(target);
+      hwOnUpdate(tl, function () {
+        var step = Math.floor((tl.time() * 30) / drop);
+        for (var i = 0; i < els.length; i++) gsap.set(els[i], { x: hwHash(step * 3 + i * 97, seed) * amp, y: hwHash(step * 3 + 1 + i * 97, seed) * amp, rotation: hwHash(step * 3 + 2 + i * 97, seed) * rot });
+      });
+    };
+    tl.set("#a10-wrap", { opacity: 1 }, 0);
+    tl.fromTo("#a10-cam", { scale: 1 }, { scale: 1.03, duration: 12.73, ease: "none" }, 0);
+        tl.fromTo("#bub-w", { opacity: 0, scale: .7, transformOrigin: "960px 560px" }, { opacity: 1, scale: 1, duration: .6, ease: "back.out(1.5)" }, 3.52);
+    tl.fromTo("#qa", { clipPath: "inset(-20% 100% -20% 0)", opacity: 1 }, { clipPath: "inset(-20% 0% -20% 0)", opacity: 1, duration: 1.1, ease: "power1.inOut" }, 3.92);
+    tl.fromTo("#qb", { clipPath: "inset(-20% 100% -20% 0)", opacity: 1 }, { clipPath: "inset(-20% 0% -20% 0)", opacity: 1, duration: 1.4, ease: "power1.inOut" }, 7.14);
+    tl.to("#sb-mouth", { scaleY: -1, transformOrigin: "0px -190px", duration: .3 }, 7.14);
+    tl.to("#sb-head", { rotation: 6, transformOrigin: "0px -190px", duration: .8, ease: "power2.inOut" }, 8.24);
+        hwBoil(tl, "#bub", { amp: 2, rot: 0.4, seed: 91 });
+    hwBoil(tl, "#sb", { amp: 1.2, rot: 0.3, seed: 92 });
+    tl.to("#a10-wrap", { opacity: 0, duration: .35, ease: "power1.in" }, 12.37);
+    window.__timelines["a10"] = tl;
+  </script>
+</template>

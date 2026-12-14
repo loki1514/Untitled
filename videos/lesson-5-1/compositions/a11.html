@@ -1,0 +1,61 @@
+<template>
+  <style>
+    @font-face { font-family: "Caveat"; src: url("assets/fonts/Caveat-700-latin.woff2") format("woff2"); font-weight: 700; font-display: block; }
+    #root { position: absolute; inset: 0; overflow: hidden; font-family: Inter, sans-serif; color: #1B2A5E; }
+    #a11-ground { position: absolute; inset: 0; background: #F4EFE4; }
+    #a11-wrap { position: absolute; inset: 0; transform-origin: 50% 50%; }
+    .ink path, path.ink { fill: none; stroke: #1B2A5E; stroke-width: 4.5; stroke-linecap: round; stroke-linejoin: round; }
+    .ink .mk, path.mk { stroke: none !important; }
+    .thin path { stroke-width: 3; }
+    .far path { stroke: rgba(27,42,94,.28); stroke-width: 3.5; }
+    .accent, path.accent { stroke: #E5484D !important; stroke-width: 6 !important; fill: none; }
+    .mk { mix-blend-mode: multiply; opacity: .92; }
+    .hand { font-family: "Caveat", cursive; font-weight: 700; }
+    .src { position: absolute; left: 96px; bottom: 54px; font-size: 28px; color: #4A5470; letter-spacing: .01em; }
+    .tag { position: absolute; left: 96px; top: 64px; font-size: 28px; letter-spacing: .16em; color: #4A5470; text-transform: uppercase; }
+    svg.stage { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; overflow: visible; }
+    
+  </style>
+  <div id="root" data-composition-id="a11" data-width="1920" data-height="1080">
+    <div id="a11-ground"></div>
+    <div id="a11-wrap" data-layout-allow-overflow>
+      <div id="a11-cam" style="position:absolute;inset:0;transform-origin:50% 50%">
+      <svg class="stage" viewBox="0 0 1920 1080"></svg>
+      
+  <div style="position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center">
+    <div id="h1" class="hand" style="font-size:150px;line-height:1;opacity:0">What happened to <span style="color:#F5A524">Sushma?</span></div>
+    <div id="h2" style="margin-top:60px;display:flex;align-items:center;gap:28px;opacity:0">
+      <div style="width:120px;height:120px;border-radius:32px;background:#7C5CFF;color:#fff;display:flex;align-items:center;justify-content:center;font-family:'Playfair Display',serif;font-weight:700;font-size:76px">E</div>
+      <div style="text-align:left"><div style="font-size:30px;letter-spacing:.16em;color:#4A5470">NEXT · LESSON 5.2</div><div style="font-size:64px;font-weight:700;letter-spacing:-.03em">Sushma's first six months</div></div>
+    </div>
+    <div id="h3" style="margin-top:70px;font-family:'Playfair Display',serif;font-weight:700;font-size:54px;letter-spacing:.08em;color:#14235C;opacity:0">GAME</div>
+  </div>
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    
+    window.hwOnUpdate = function (tl, fn) {
+      if (!tl.__hwRenders) { tl.__hwRenders = []; tl.eventCallback("onUpdate", function () { for (var i = 0; i < tl.__hwRenders.length; i++) tl.__hwRenders[i](); }); }
+      tl.__hwRenders.push(fn); fn();
+    };
+    window.hwHash = function (n, seed) { var x = Math.sin(n * 127.1 + (seed || 1) * 311.7) * 43758.5453; return (x - Math.floor(x)) * 2 - 1; };
+    window.hwBoil = function (tl, target, o) {
+      o = o || {}; var amp = o.amp ?? 1.6, rot = o.rot ?? .5, drop = o.frameDrop || 3, seed = o.seed || 1;
+      var els = gsap.utils.toArray(target);
+      hwOnUpdate(tl, function () {
+        var step = Math.floor((tl.time() * 30) / drop);
+        for (var i = 0; i < els.length; i++) gsap.set(els[i], { x: hwHash(step * 3 + i * 97, seed) * amp, y: hwHash(step * 3 + 1 + i * 97, seed) * amp, rotation: hwHash(step * 3 + 2 + i * 97, seed) * rot });
+      });
+    };
+    tl.fromTo("#a11-wrap", { opacity: 0 }, { opacity: 1, duration: .5, ease: "power1.out" }, .25);
+    tl.fromTo("#a11-cam", { scale: 1 }, { scale: 1.03, duration: 9.29, ease: "none" }, 0);
+        tl.fromTo("#h1", { clipPath: "inset(-20% 100% -20% 0)", opacity: 1 }, { clipPath: "inset(-20% 0% -20% 0)", opacity: 1, duration: 1.2, ease: "power1.inOut" }, 0.50);
+    tl.fromTo("#h2", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.6, ease: "expo.out" }, 3.17);
+    tl.fromTo("#h3", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.6, ease: "expo.out" }, 4.37);
+    
+    tl.to("#a11-wrap", { opacity: 0, filter: "blur(8px)", duration: .22, ease: "power2.in" }, 9.05);
+    window.__timelines["a11"] = tl;
+  </script>
+</template>

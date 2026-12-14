@@ -1,0 +1,39 @@
+<template>
+  <style>
+#root{position:absolute;inset:0;font-family:Inter,sans-serif;color:#0B1530;}
+.ey{font-size:28px;letter-spacing:.16em;text-transform:uppercase;color:#4A5470;font-weight:400}
+.h1{font-size:112px;line-height:1.0;letter-spacing:-.045em;font-weight:700}
+.h2{font-size:76px;line-height:1.05;letter-spacing:-.035em;font-weight:700}
+.lead{font-size:40px;line-height:1.35;color:#3A4562;letter-spacing:-.01em}
+.serif{font-family:'Playfair Display',serif;font-style:italic;font-weight:400;letter-spacing:-.01em}
+.glass{background:rgba(255,255,255,.62);border:1.5px solid rgba(255,255,255,.85);border-radius:36px;
+ box-shadow:inset 0 2px 0 rgba(255,255,255,.95),0 2px 4px rgba(11,21,48,.04),0 30px 80px -30px rgba(11,21,48,.28)}
+.center{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.src{position:absolute;left:160px;bottom:110px;font-size:28px;color:#4A5470;letter-spacing:.01em}
+</style>
+  <div id="root" data-composition-id="s05" data-width="1920" data-height="1080">
+    <div id="s05-wrap" style="position:absolute;inset:0">
+
+      <div class="ey" id="s05-ey" style="position:absolute;left:260px;top:210px">The question most of us are taught</div>
+      <div class="glass" id="s05-card" style="position:absolute;left:260px;right:260px;top:330px;padding:70px 90px">
+        <div style="font-size:104px;line-height:1.05;letter-spacing:-.045em;font-weight:700"><span id="s05-w0" style="display:inline-block;" class="">Who&nbsp;</span><span id="s05-w1" style="display:inline-block;" class="">will&nbsp;</span><span id="s05-w2" style="display:inline-block;" class="">give&nbsp;</span><span id="s05-w3" style="display:inline-block;" class="">me&nbsp;</span><span id="s05-w4" style="display:inline-block;" class="">a&nbsp;</span><span id="s05-w5" style="display:inline-block;" class="">job?&nbsp;</span></div>
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const W = "#s05-wrap";
+    tl.fromTo(W, { opacity: 0, filter: "blur(14px)", y: 26 }, { opacity: 1, filter: "blur(0px)", y: 0, duration: 0.9, ease: "expo.out" }, 0);
+    tl.fromTo("#s05-ey", { opacity: 0, y: 14, filter: "blur(10px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.8, ease: "expo.out" }, 0.4);
+    tl.fromTo("#s05-card", { opacity: 0, y: 40, filter: "blur(10px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 1.0, ease: "expo.out" }, 2.13);
+    tl.fromTo("#s05-w0", { opacity: 0, y: 28, filter: "blur(10px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.8, ease: "expo.out" }, 2.82);
+    tl.fromTo("#s05-w1", { opacity: 0, y: 28, filter: "blur(10px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.8, ease: "expo.out" }, 2.96);
+    tl.fromTo("#s05-w2", { opacity: 0, y: 28, filter: "blur(10px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.8, ease: "expo.out" }, 3.1);
+    tl.fromTo("#s05-w3", { opacity: 0, y: 28, filter: "blur(10px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.8, ease: "expo.out" }, 3.24);
+    tl.fromTo("#s05-w4", { opacity: 0, y: 28, filter: "blur(10px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.8, ease: "expo.out" }, 3.38);
+    tl.fromTo("#s05-w5", { opacity: 0, y: 28, filter: "blur(10px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.8, ease: "expo.out" }, 3.52);
+
+    tl.to(W, { opacity: 0, filter: "blur(14px)", y: -18, duration: 0.55, ease: "power2.in" }, 4.45);
+    window.__timelines["s05"] = tl;
+  </script>
+</template>

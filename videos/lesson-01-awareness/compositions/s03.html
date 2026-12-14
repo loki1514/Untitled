@@ -1,0 +1,60 @@
+<template>
+  <style>
+#root{position:absolute;inset:0;font-family:Inter,sans-serif;color:#0B1530;}
+.ey{font-size:28px;letter-spacing:.16em;text-transform:uppercase;color:#4A5470;font-weight:400}
+.h1{font-size:112px;line-height:1.0;letter-spacing:-.045em;font-weight:700}
+.h2{font-size:76px;line-height:1.05;letter-spacing:-.035em;font-weight:700}
+.lead{font-size:40px;line-height:1.35;color:#3A4562;letter-spacing:-.01em}
+.serif{font-family:'Playfair Display',serif;font-style:italic;font-weight:400;letter-spacing:-.01em}
+.glass{background:rgba(255,255,255,.62);border:1.5px solid rgba(255,255,255,.85);border-radius:36px;
+ box-shadow:inset 0 2px 0 rgba(255,255,255,.95),0 2px 4px rgba(11,21,48,.04),0 30px 80px -30px rgba(11,21,48,.28)}
+.center{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.src{position:absolute;left:160px;bottom:110px;font-size:28px;color:#4A5470;letter-spacing:.01em}
+</style>
+  <div id="root" data-composition-id="s03" data-width="1920" data-height="1080">
+    <div id="s03-wrap" style="position:absolute;inset:0">
+
+      <div style="position:absolute;left:200px;top:200px;width:1520px">
+        <div class="h2"><span id="s03-w0" style="display:inline-block;" class="">Someone&nbsp;</span><span id="s03-w1" style="display:inline-block;" class="">noticed&nbsp;</span><span id="s03-w2" style="display:inline-block;" class="">a&nbsp;</span><span id="s03-w3" style="display:inline-block;" class="">problem&nbsp;</span><span id="s03-w4" style="display:inline-block;" class="">—&nbsp;</span><br/><span class="serif" style="font-weight:400" id="s03-s">and decided to solve it.</span></div>
+      </div>
+        <div id="s03-c0" class="glass" style="position:absolute;left:200px;top:520px;width:480px;padding:40px 44px;text-align:left">
+          <div style="font-size:28px;letter-spacing:.14em;color:#4A5470">PROBLEM</div>
+          <div style="font-size:40px;font-weight:700;letter-spacing:-.02em;margin-top:10px">Tired commuters</div>
+          <div style="height:2px;background:#F5A524;margin:26px 0;width:80px"></div>
+          <div style="font-size:28px;letter-spacing:.14em;color:#4A5470">SOLVED WITH</div>
+          <div class="serif" style="font-size:44px;margin-top:8px">hot tea in two minutes</div>
+        </div>
+        <div id="s03-c1" class="glass" style="position:absolute;left:730px;top:520px;width:480px;padding:40px 44px;text-align:left">
+          <div style="font-size:28px;letter-spacing:.14em;color:#4A5470">PROBLEM</div>
+          <div style="font-size:40px;font-weight:700;letter-spacing:-.02em;margin-top:10px">No printer at home</div>
+          <div style="height:2px;background:#2F9BD6;margin:26px 0;width:80px"></div>
+          <div style="font-size:28px;letter-spacing:.14em;color:#4A5470">SOLVED WITH</div>
+          <div class="serif" style="font-size:44px;margin-top:8px">copies on the corner</div>
+        </div>
+        <div id="s03-c2" class="glass" style="position:absolute;left:1260px;top:520px;width:480px;padding:40px 44px;text-align:left">
+          <div style="font-size:28px;letter-spacing:.14em;color:#4A5470">PROBLEM</div>
+          <div style="font-size:40px;font-weight:700;letter-spacing:-.02em;margin-top:10px">A broken phone</div>
+          <div style="height:2px;background:#E5484D;margin:26px 0;width:80px"></div>
+          <div style="font-size:28px;letter-spacing:.14em;color:#4A5470">SOLVED WITH</div>
+          <div class="serif" style="font-size:44px;margin-top:8px">fixed by evening</div>
+        </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const W = "#s03-wrap";
+    tl.fromTo(W, { opacity: 0, filter: "blur(14px)", y: 26 }, { opacity: 1, filter: "blur(0px)", y: 0, duration: 0.9, ease: "expo.out" }, 0);
+    tl.fromTo("#s03-w0", { opacity: 0, y: 28, filter: "blur(10px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.8, ease: "expo.out" }, 3.14);
+    tl.fromTo("#s03-w1", { opacity: 0, y: 28, filter: "blur(10px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.8, ease: "expo.out" }, 3.25);
+    tl.fromTo("#s03-w2", { opacity: 0, y: 28, filter: "blur(10px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.8, ease: "expo.out" }, 3.36);
+    tl.fromTo("#s03-w3", { opacity: 0, y: 28, filter: "blur(10px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.8, ease: "expo.out" }, 3.47);
+    tl.fromTo("#s03-w4", { opacity: 0, y: 28, filter: "blur(10px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.8, ease: "expo.out" }, 3.58);
+    tl.fromTo("#s03-s", { opacity: 0, y: 40, filter: "blur(10px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 1.0, ease: "expo.out" }, 4.87);
+    tl.fromTo("#s03-c0", { opacity: 0, y: 50, filter: "blur(10px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 1.0, ease: "expo.out" }, 3.65);
+    tl.fromTo("#s03-c1", { opacity: 0, y: 50, filter: "blur(10px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 1.0, ease: "expo.out" }, 4.0);
+    tl.fromTo("#s03-c2", { opacity: 0, y: 50, filter: "blur(10px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 1.0, ease: "expo.out" }, 4.35);
+
+    tl.to(W, { opacity: 0, filter: "blur(14px)", y: -18, duration: 0.55, ease: "power2.in" }, 6.91);
+    window.__timelines["s03"] = tl;
+  </script>
+</template>

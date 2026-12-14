@@ -1,0 +1,44 @@
+<template>
+  <style>
+#root{position:absolute;inset:0;font-family:Inter,sans-serif;color:#0B1530;}
+.ey{font-size:28px;letter-spacing:.16em;text-transform:uppercase;color:#4A5470;font-weight:400}
+.h1{font-size:112px;line-height:1.0;letter-spacing:-.045em;font-weight:700}
+.h2{font-size:76px;line-height:1.05;letter-spacing:-.035em;font-weight:700}
+.lead{font-size:40px;line-height:1.35;color:#3A4562;letter-spacing:-.01em}
+.serif{font-family:'Playfair Display',serif;font-style:italic;font-weight:400;letter-spacing:-.01em}
+.glass{background:rgba(255,255,255,.62);border:1.5px solid rgba(255,255,255,.85);border-radius:36px;
+ box-shadow:inset 0 2px 0 rgba(255,255,255,.95),0 2px 4px rgba(11,21,48,.04),0 30px 80px -30px rgba(11,21,48,.28)}
+.center{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.src{position:absolute;left:160px;bottom:110px;font-size:28px;color:#4A5470;letter-spacing:.01em}
+</style>
+  <div id="root" data-composition-id="s13" data-width="1920" data-height="1080">
+    <div id="s13-wrap" style="position:absolute;inset:0">
+
+      
+      <div class="glass" id="s13-card" style="position:absolute;left:260px;right:260px;top:290px;padding:64px 90px 74px">
+        <div class="ey" style="color:#B4262B">Myth 3</div>
+        <div style="position:relative;display:inline-block;margin-top:18px">
+          <div id="s13-m" style="font-size:84px;font-weight:700;letter-spacing:-.04em;line-height:1.05">Entrepreneurs are born.</div>
+          <div id="s13-x" style="position:absolute;left:-8px;right:-8px;top:53%;height:6px;border-radius:4px;background:#E5484D;transform-origin:left center"></div>
+        </div>
+        <div style="height:2px;width:120px;background:#7C5CFF;margin:46px 0 34px" id="s13-bar"></div>
+        <div class="ey" id="s13-ry" style="color:#1F7A4F">In reality</div>
+        <div class="serif" id="s13-r" style="font-size:72px;line-height:1.12;margin-top:14px">Noticing, asking, testing, persuading — skills you can practise.</div>
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const W = "#s13-wrap";
+    tl.fromTo(W, { opacity: 0, filter: "blur(14px)", y: 26 }, { opacity: 1, filter: "blur(0px)", y: 0, duration: 0.9, ease: "expo.out" }, 0);
+    tl.fromTo("#s13-card", { opacity: 0, y: 50, filter: "blur(10px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 1, ease: "expo.out" }, 0.39999999999999997);
+    tl.fromTo("#s13-m", { color: "#0B1530" }, { color: "#9AA2B8", duration: .6 }, 2.65);
+    tl.fromTo("#s13-x", { scaleX: 0 }, { scaleX: 1, duration: .7, ease: "expo.inOut" }, 2.65);
+    tl.fromTo("#s13-bar", { scaleX: 0, transformOrigin: "left center" }, { scaleX: 1, duration: .8, ease: "expo.out" }, 2.95);
+    tl.fromTo("#s13-ry", { opacity: 0, y: 14, filter: "blur(10px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.8, ease: "expo.out" }, 3.05);
+    tl.fromTo("#s13-r", { opacity: 0, y: 40, filter: "blur(10px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 1.0, ease: "expo.out" }, 3.15);
+
+    tl.to(W, { opacity: 0, filter: "blur(14px)", y: -18, duration: 0.55, ease: "power2.in" }, 9.42);
+    window.__timelines["s13"] = tl;
+  </script>
+</template>

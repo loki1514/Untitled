@@ -1,0 +1,58 @@
+<template>
+  <style>
+    @font-face { font-family: "Caveat"; src: url("assets/fonts/Caveat-700-latin.woff2") format("woff2"); font-weight: 700; font-display: block; }
+    #root { position: absolute; inset: 0; overflow: hidden; font-family: Inter, sans-serif; color: #1B2A5E; }
+    #i5-ground { position: absolute; inset: 0; background: transparent; }
+    #i5-wrap { position: absolute; inset: 0; transform-origin: 50% 50%; }
+    .ink path, path.ink { fill: none; stroke: #1B2A5E; stroke-width: 4.5; stroke-linecap: round; stroke-linejoin: round; }
+    .ink .mk, path.mk { stroke: none !important; }
+    .thin path { stroke-width: 3; }
+    .far path { stroke: rgba(27,42,94,.28); stroke-width: 3.5; }
+    .accent, path.accent { stroke: #E5484D !important; stroke-width: 6 !important; fill: none; }
+    .mk { mix-blend-mode: multiply; opacity: .92; }
+    .hand { font-family: "Caveat", cursive; font-weight: 700; }
+    .src { position: absolute; left: 96px; bottom: 54px; font-size: 28px; color: #4A5470; letter-spacing: .01em; }
+    .tag { position: absolute; left: 96px; top: 64px; font-size: 28px; letter-spacing: .16em; color: #4A5470; text-transform: uppercase; }
+    svg.stage { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; overflow: visible; }
+    
+  </style>
+  <div id="root" data-composition-id="i5" data-width="1920" data-height="1080">
+    <div id="i5-ground"></div>
+    <div id="i5-wrap" data-layout-allow-overflow>
+      <div id="i5-cam" style="position:absolute;inset:0;transform-origin:50% 50%">
+      <svg class="stage" viewBox="0 0 1920 1080"><defs><radialGradient id="g-glow"><stop offset="0" stop-color="#FFD58A"/><stop offset="1" stop-color="#FFD58A" stop-opacity="0"/></radialGradient></defs><circle id="sp5" cx="960" cy="540" r="9" fill="#E3A42B"/></svg>
+      <div style="position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center">
+  <div id="lg" style="font-family:'Playfair Display',serif;font-weight:700;font-size:190px;letter-spacing:.06em;color:#14235C;line-height:1;opacity:0">GAME<sup style="font-family:Inter;font-size:40px;font-weight:400;vertical-align:top;margin-left:6px">®</sup></div>
+  <div id="lg-s" style="margin-top:14px;font-size:34px;color:#E1251B;opacity:0">Global Academy of Management and Entrepreneurship</div>
+  <div id="lg-t" style="margin-top:70px;font-size:50px;font-weight:600;letter-spacing:-.02em;opacity:0">Find your strength. Play it into the <span style="font-family:'Playfair Display',serif;font-style:italic;font-weight:400">real world.</span></div>
+</div>
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    
+    window.hwOnUpdate = function (tl, fn) {
+      if (!tl.__hwRenders) { tl.__hwRenders = []; tl.eventCallback("onUpdate", function () { for (var i = 0; i < tl.__hwRenders.length; i++) tl.__hwRenders[i](); }); }
+      tl.__hwRenders.push(fn); fn();
+    };
+    window.hwHash = function (n, seed) { var x = Math.sin(n * 127.1 + (seed || 1) * 311.7) * 43758.5453; return (x - Math.floor(x)) * 2 - 1; };
+    window.hwBoil = function (tl, target, o) {
+      o = o || {}; var amp = o.amp ?? 1.6, rot = o.rot ?? .5, drop = o.frameDrop || 3, seed = o.seed || 1;
+      var els = gsap.utils.toArray(target);
+      hwOnUpdate(tl, function () {
+        var step = Math.floor((tl.time() * 30) / drop);
+        for (var i = 0; i < els.length; i++) gsap.set(els[i], { x: hwHash(step * 3 + i * 97, seed) * amp, y: hwHash(step * 3 + 1 + i * 97, seed) * amp, rotation: hwHash(step * 3 + 2 + i * 97, seed) * rot });
+      });
+    };
+    tl.set("#i5-wrap", { opacity: 1 }, 0);
+    tl.fromTo("#i5-cam", { scale: 1 }, { scale: 1.03, duration: 8.00, ease: "none" }, 0);
+        tl.to("#sp5", { scale: 30, opacity: 0, transformOrigin: "960px 540px", duration: .9, ease: "power3.in" }, .1);
+    tl.fromTo("#lg", { opacity: 0, filter: "blur(12px)" }, { opacity: 1, filter: "blur(0px)", duration: 1.0, ease: "expo.out" }, .7);
+    tl.fromTo("#lg-s", { opacity: 0, filter: "blur(6px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.8, ease: "expo.out" }, 1.40);
+    tl.fromTo("#lg-t", { opacity: 0, filter: "blur(6px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.8, ease: "expo.out" }, 2.40);
+    
+    
+    window.__timelines["i5"] = tl;
+  </script>
+</template>

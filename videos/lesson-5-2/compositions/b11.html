@@ -1,0 +1,56 @@
+<template>
+  <style>
+    @font-face { font-family: "Caveat"; src: url("assets/fonts/Caveat-700-latin.woff2") format("woff2"); font-weight: 700; font-display: block; }
+    #root { position: absolute; inset: 0; overflow: hidden; font-family: Inter, sans-serif; color: #1B2A5E; }
+    #b11-ground { position: absolute; inset: 0; background: #F4EFE4; }
+    #b11-wrap { position: absolute; inset: 0; transform-origin: 50% 50%; }
+    .ink path, path.ink { fill: none; stroke: #1B2A5E; stroke-width: 4.5; stroke-linecap: round; stroke-linejoin: round; }
+    .ink .mk, path.mk { stroke: none !important; }
+    .thin path { stroke-width: 3; }
+    .far path { stroke: rgba(27,42,94,.28); stroke-width: 3.5; }
+    .accent, path.accent { stroke: #E5484D !important; stroke-width: 6 !important; fill: none; }
+    .mk { mix-blend-mode: multiply; opacity: .92; }
+    .hand { font-family: "Caveat", cursive; font-weight: 700; }
+    .src { position: absolute; left: 96px; bottom: 54px; font-size: 28px; color: #4A5470; letter-spacing: .01em; }
+    .tag { position: absolute; left: 96px; top: 64px; font-size: 28px; letter-spacing: .16em; color: #4A5470; text-transform: uppercase; }
+    svg.stage { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; overflow: visible; }
+    
+  </style>
+  <div id="root" data-composition-id="b11" data-width="1920" data-height="1080">
+    <div id="b11-ground"></div>
+    <div id="b11-wrap" data-layout-allow-overflow>
+      <div id="b11-cam" style="position:absolute;inset:0;transform-origin:50% 50%">
+      <svg class="stage" viewBox="0 0 1920 1080"><g id="qc" class="ink"><path class="mk" d="M300 150 h1320 v640 h-1320 Z" fill="#FFFDF8" stroke="none"/><path d="M297.4 149.4 Q961.0 147.2 1623.3 150.9 M1620.6 146.8 Q1622.3 468.7 1620.9 792.4 M1623.2 789.8 Q960.2 789.5 297.0 790.3 M299.6 793.0 Q297.1 467.2 300.1 147.4"/></g></svg>
+      <div id="qt" style="position:absolute;left:380px;top:200px;font-size:30px;letter-spacing:.16em;color:#A86A00">YOUR QUEST · WEEK 5 &nbsp;&nbsp;·&nbsp;&nbsp;◆ +150 XP</div><div id="qh" style="position:absolute;left:380px;top:250px;width:1180px;font-size:76px;font-weight:700;letter-spacing:-.03em">Do the maths on <span class="hand" style="font-weight:700;color:#B86400">your</span> idea.</div><div id="i1" style="position:absolute;left:400px;top:410px;display:flex;align-items:center;gap:30px;opacity:0"><div id="i1k" style="width:60px;height:60px;border-radius:16px;border:4px solid #F5A524;display:flex;align-items:center;justify-content:center;font-size:40px;color:#F5A524">✓</div><div class="hand" style="font-size:64px">Pick one thing you could sell</div></div><div id="i2" style="position:absolute;left:400px;top:520px;display:flex;align-items:center;gap:30px;opacity:0"><div id="i2k" style="width:60px;height:60px;border-radius:16px;border:4px solid #F5A524;display:flex;align-items:center;justify-content:center;font-size:40px;color:#F5A524">✓</div><div class="hand" style="font-size:64px">Cost of one unit · your price</div></div><div id="i3" style="position:absolute;left:400px;top:630px;display:flex;align-items:center;gap:30px;opacity:0"><div id="i3k" style="width:60px;height:60px;border-radius:16px;border:4px solid #F5A524;display:flex;align-items:center;justify-content:center;font-size:40px;color:#F5A524">✓</div><div class="hand" style="font-size:64px">Units a day to break even</div></div><div id="logo" style="position:absolute;left:0;right:0;top:860px;text-align:center;opacity:0"><span style="font-family:'Playfair Display',serif;font-weight:700;font-size:72px;letter-spacing:.08em;color:#14235C">GAME</span><div style="font-size:28px;color:#E5484D">Global Academy of Management and Entrepreneurship</div></div>
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    
+    window.hwOnUpdate = function (tl, fn) {
+      if (!tl.__hwRenders) { tl.__hwRenders = []; tl.eventCallback("onUpdate", function () { for (var i = 0; i < tl.__hwRenders.length; i++) tl.__hwRenders[i](); }); }
+      tl.__hwRenders.push(fn); fn();
+    };
+    window.hwHash = function (n, seed) { var x = Math.sin(n * 127.1 + (seed || 1) * 311.7) * 43758.5453; return (x - Math.floor(x)) * 2 - 1; };
+    window.hwBoil = function (tl, target, o) {
+      o = o || {}; var amp = o.amp ?? 1.6, rot = o.rot ?? .5, drop = o.frameDrop || 3, seed = o.seed || 1;
+      var els = gsap.utils.toArray(target);
+      hwOnUpdate(tl, function () {
+        var step = Math.floor((tl.time() * 30) / drop);
+        for (var i = 0; i < els.length; i++) gsap.set(els[i], { x: hwHash(step * 3 + i * 97, seed) * amp, y: hwHash(step * 3 + 1 + i * 97, seed) * amp, rotation: hwHash(step * 3 + 2 + i * 97, seed) * rot });
+      });
+    };
+    tl.fromTo("#b11-wrap", { opacity: 0, filter: "blur(10px)" }, { opacity: 1, filter: "blur(0px)", duration: .45, ease: "power2.out" }, 0);
+    tl.fromTo("#b11-cam", { scale: 1 }, { scale: 1.03, duration: 17.78, ease: "none" }, 0);
+        tl.fromTo("#qt", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.5, ease: "expo.out" }, 0.30);
+    tl.fromTo("#qh", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.6, ease: "expo.out" }, 0.80);
+    tl.fromTo("#i1", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.5, ease: "expo.out" }, 1.56);
+    tl.fromTo("#i2", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.5, ease: "expo.out" }, 3.70);
+    tl.fromTo("#i3", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.5, ease: "expo.out" }, 8.33);
+    tl.fromTo("#logo", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.8, ease: "expo.out" }, 13.08);
+        hwBoil(tl, "#qc", { amp: 1.2, rot: 0.15, seed: 150 });
+    tl.to("#b11-wrap", { opacity: 0, filter: "blur(8px)", duration: .22, ease: "power2.in" }, 17.54);
+    window.__timelines["b11"] = tl;
+  </script>
+</template>

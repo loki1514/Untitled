@@ -1,0 +1,714 @@
+{
+  "title": "The real maths of a chai tapri — sourced facts",
+  "compiled": "2026-12-14",
+  "facts": [
+    {
+      "id": "fssai_registration_threshold",
+      "claim": "From 1 April 2026, a food business with annual turnover up to ₹1.5 crore needs only FSSAI basic Registration (not a State/Central Licence). Above ₹1.5 crore up to ₹50 crore needs a State Licence.",
+      "value": 15000000,
+      "unit": "INR annual turnover (upper limit for Registration)",
+      "source_title": "FSSAI Order/FAQs on FSS (Licensing and Registration) Amendment Regulations, 2026 (dated 27 Mar 2026)",
+      "source_url": "https://www.fssai.gov.in/upload/advisories/2026/03/69c6a23234827order_27032026.pdf",
+      "source_type": "primary",
+      "date_accessed": "2026-12-14",
+      "confidence": "high",
+      "note": "Applies to new applications on/after 01.04.2026. The old limit was ₹12 lakh (see fssai_old_threshold). Many websites/reels still quote ₹12 lakh — outdated."
+    },
+    {
+      "id": "fssai_old_threshold",
+      "claim": "Before April 2026, 'petty' food businesses (hawkers, temporary stall holders, small retailers) with turnover up to ₹12 lakh needed FSSAI Registration.",
+      "value": 1200000,
+      "unit": "INR annual turnover",
+      "source_title": "FSSAI FAQs on Licensing & Registration (26 Jul 2022)",
+      "source_url": "https://www.fssai.gov.in/upload/uploadfiles/files/FAQs_Licensing_Registration_26_07_2022.pdf",
+      "source_type": "primary",
+      "date_accessed": "2026-12-14",
+      "confidence": "high",
+      "note": "Historical; superseded by the ₹1.5 crore threshold from 1 Apr 2026."
+    },
+    {
+      "id": "fssai_registration_fee",
+      "claim": "FSSAI basic Registration fee is ₹100 per year.",
+      "value": 100,
+      "unit": "INR per year",
+      "source_title": "FSSAI FAQs on Licensing & Registration (26 Jul 2022)",
+      "source_url": "https://www.fssai.gov.in/upload/uploadfiles/files/FAQs_Licensing_Registration_26_07_2022.pdf",
+      "source_type": "primary",
+      "date_accessed": "2026-12-14",
+      "confidence": "medium",
+      "note": "FSSAI 2022 FAQ lists 'Fee: Rs. 100' for registration (canteen table); the ₹100/yr registration fee is in Schedule 3 of the FSS Licensing Regs and widely restated (e.g. Tally Solutions guide says it is unchanged after 2026 amendment). The 2026 FAQ confirms an 'annual fee for registration' exists but does not restate the amount. Verify on foscos.fssai.gov.in before filming."
+    },
+    {
+      "id": "fssai_validity_perpetual",
+      "claim": "FSSAI licences and registrations now have perpetual validity — no renewal needed unless suspended, cancelled or surrendered. Fee can be paid for any number of years at once.",
+      "value": null,
+      "unit": "",
+      "source_title": "FSSAI Order/FAQs on FSS (Licensing and Registration) Amendment Regulations, 2026 (dated 27 Mar 2026)",
+      "source_url": "https://www.fssai.gov.in/upload/advisories/2026/03/69c6a23234827order_27032026.pdf",
+      "source_type": "primary",
+      "date_accessed": "2026-12-14",
+      "confidence": "high",
+      "note": "Earlier rule (pre-2026): registration could be taken for 1 to 5 years at a time (FSSAI 2022 FAQ Q37). Hygiene rules (Schedule 4) still apply."
+    },
+    {
+      "id": "fssai_street_vendor_deemed",
+      "claim": "Street food vendors, hawkers, food carts and food trucks registered under the Street Vendors Act 2014 are 'deemed registered' under FSSAI — no separate FSSAI registration or fee.",
+      "value": null,
+      "unit": "",
+      "source_title": "FSSAI Order/FAQs on FSS (Licensing and Registration) Amendment Regulations, 2026 (dated 27 Mar 2026)",
+      "source_url": "https://www.fssai.gov.in/upload/advisories/2026/03/69c6a23234827order_27032026.pdf",
+      "source_type": "primary",
+      "date_accessed": "2026-12-14",
+      "confidence": "high",
+      "note": "Introduced by the 2026 amendment (gazette 10.03.2026). They must still follow Schedule 4 hygiene requirements."
+    },
+    {
+      "id": "fssai_registration_time",
+      "claim": "FSSAI registration must be issued within 7 days of a complete application; if the authority wants to inspect, inspection must happen within 30 days.",
+      "value": 7,
+      "unit": "days (max, no inspection)",
+      "source_title": "FSSAI FAQs on Licensing & Registration (26 Jul 2022)",
+      "source_url": "https://www.fssai.gov.in/upload/uploadfiles/files/FAQs_Licensing_Registration_26_07_2022.pdf",
+      "source_type": "primary",
+      "date_accessed": "2026-12-14",
+      "confidence": "high",
+      "note": "Statutory maximum, not a guarantee of real-world speed."
+    },
+    {
+      "id": "svact_certificate_of_vending",
+      "claim": "Under the Street Vendors Act 2014, every street vendor identified in the survey (age 14+ or as prescribed) is issued a 'certificate of vending' by the Town Vending Committee (TVC).",
+      "value": null,
+      "unit": "",
+      "source_title": "Street Vendors (Protection of Livelihood and Regulation of Street Vending) Act, 2014 (Act 7 of 2014), Gazette text via PRS",
+      "source_url": "https://prsindia.org/files/bills_acts/bills_parliament/2012/Street_Vendors__Act,_2014.pdf",
+      "source_type": "primary",
+      "date_accessed": "2026-12-14",
+      "confidence": "high",
+      "note": "Section 4(1). Section 3: TVC conducts the survey; no vendor identified in the survey may be evicted until the survey is done and certificates issued."
+    },
+    {
+      "id": "svact_tvc",
+      "claim": "The Town Vending Committee is a body constituted by the appropriate (state) Government under Section 22 of the Act; vending zones are designated by the local authority on TVC recommendation.",
+      "value": null,
+      "unit": "",
+      "source_title": "Street Vendors (Protection of Livelihood and Regulation of Street Vending) Act, 2014 (Act 7 of 2014), Gazette text via PRS",
+      "source_url": "https://prsindia.org/files/bills_acts/bills_parliament/2012/Street_Vendors__Act,_2014.pdf",
+      "source_type": "primary",
+      "date_accessed": "2026-12-14",
+      "confidence": "high",
+      "note": "Sec 2(1)(m), 2(1)(n), Sec 22."
+    },
+    {
+      "id": "svact_vending_fee",
+      "claim": "A vendor with a certificate of vending must pay vending fees as specified in the state/city scheme; the certificate is valid and renewable for periods set in the scheme.",
+      "value": null,
+      "unit": "",
+      "source_title": "Street Vendors (Protection of Livelihood and Regulation of Street Vending) Act, 2014 (Act 7 of 2014), Gazette text via PRS",
+      "source_url": "https://prsindia.org/files/bills_acts/bills_parliament/2012/Street_Vendors__Act,_2014.pdf",
+      "source_type": "primary",
+      "date_accessed": "2026-12-14",
+      "confidence": "high",
+      "note": "Sections 8, 9. Actual fee amounts are set per city scheme — not found for Bengaluru; omit a number."
+    },
+    {
+      "id": "svact_street_vendor_definition",
+      "claim": "A 'street vendor' sells food items or everyday goods/services in a street, footpath, public park or other public/private area from a temporary built-up structure or by moving place to place.",
+      "value": null,
+      "unit": "",
+      "source_title": "Street Vendors (Protection of Livelihood and Regulation of Street Vending) Act, 2014 (Act 7 of 2014), Gazette text via PRS",
+      "source_url": "https://prsindia.org/files/bills_acts/bills_parliament/2012/Street_Vendors__Act,_2014.pdf",
+      "source_type": "primary",
+      "date_accessed": "2026-12-14",
+      "confidence": "high",
+      "note": "Sec 2(1)(l). A fixed shop in a building is NOT a street vendor and needs a municipal trade licence instead."
+    },
+    {
+      "id": "blr_trade_licence_needed",
+      "claim": "In Bengaluru, eating establishments (hotels, restaurants, food stalls, canteens, bakeries) need a municipal trade licence; since the Greater Bengaluru Governance Act 2025, this function moved from BBMP to the Greater Bengaluru Authority (GBA) and its city corporations.",
+      "value": null,
+      "unit": "",
+      "source_title": "Trade Licence in Bengaluru (2026): BBMP, the GBA Takeover, Fees and Renewal (calcguru.in) / Karnataka Act 36 of 2025",
+      "source_url": "https://calcguru.in/trade-license-bangalore/",
+      "source_type": "secondary",
+      "date_accessed": "2026-12-14",
+      "confidence": "medium",
+      "note": "Secondary guides; GBA Act text at https://prsindia.org/files/bills_acts/acts_states/karnataka/2025/Act36of2025KA.pdf. Licence year runs 1 Apr–31 Mar; late renewal penalties reported (25% in March, 100% after 1 Apr — Deccan Herald/Asianet). Check gba.karnataka.gov.in for current portal."
+    },
+    {
+      "id": "blr_trade_licence_fee_tea_stall",
+      "claim": "BBMP's 2016 trade-licence fee schedule listed small coffee/tea stalls under 200 sq ft at a flat ₹2,000.",
+      "value": 2000,
+      "unit": "INR (likely per year)",
+      "source_title": "BBMP Trade Category NEW Fees (23-02-2016)",
+      "source_url": "https://site.bbmp.gov.in/PDF/trade license/Trade_Category_NEW_Fees (23-02-2016).pdf",
+      "source_type": "primary",
+      "date_accessed": "2026-12-14",
+      "confidence": "low",
+      "note": "Seen only in a search-result excerpt; the PDF timed out when fetched, so not directly verified. 10 years old and BBMP has since been replaced by GBA. Use only as 'order of magnitude: a few thousand rupees a year'."
+    },
+    {
+      "id": "gst_threshold_services",
+      "claim": "A business supplying only services (restaurant/food service counts as a service) need not register for GST until aggregate turnover crosses ₹20 lakh a year (₹10 lakh in some special-category states).",
+      "value": 2000000,
+      "unit": "INR annual turnover",
+      "source_title": "GST Council — GST for MSMEs sectoral booklet",
+      "source_url": "https://gstcouncil.gov.in/sites/default/files/2024-02/sectoral-booklet-msme.pdf",
+      "source_type": "primary",
+      "date_accessed": "2026-12-14",
+      "confidence": "high",
+      "note": "Section 22 CGST Act. The ₹40 lakh goods threshold does not apply to restaurant service. Booklet dates from 2017 but the ₹20 lakh services limit is unchanged."
+    },
+    {
+      "id": "gst_composition_restaurant_rate",
+      "claim": "Restaurants under the GST composition scheme pay 5% of turnover (2.5% CGST + 2.5% SGST), without input tax credit.",
+      "value": 5,
+      "unit": "% of turnover",
+      "source_title": "CBIC FAQ on Composition Levy",
+      "source_url": "https://cbic-gst.gov.in/pdf/faq-manual/faq-composition-levy-revised.pdf",
+      "source_type": "primary",
+      "date_accessed": "2026-12-14",
+      "confidence": "high",
+      "note": "Composition taxpayers cannot collect GST from customers on the bill; the 5% comes out of their own revenue. Restaurants serving alcohol excluded."
+    },
+    {
+      "id": "gst_composition_limit",
+      "claim": "The turnover limit to opt for the GST composition scheme is ₹1.5 crore (notification 14/2019-Central Tax).",
+      "value": 15000000,
+      "unit": "INR annual turnover",
+      "source_title": "Notification 14/2019-Central Tax, dt. 07-03-2019 (GST Council)",
+      "source_url": "https://gstcouncil.gov.in/node/4100",
+      "source_type": "primary",
+      "date_accessed": "2026-12-14",
+      "confidence": "medium",
+      "note": "Lower limit (₹75 lakh) in some special-category states. Not re-verified against any 2025–26 changes."
+    },
+    {
+      "id": "lpg_19kg_bengaluru_dec2026",
+      "claim": "Commercial 19 kg LPG cylinder price in Bengaluru, December 2026: ₹2,926.50.",
+      "value": 2926.5,
+      "unit": "INR per 19 kg cylinder",
+      "source_title": "GoodReturns — LPG Price in Bangalore",
+      "source_url": "https://www.goodreturns.in/lpg-price-in-bangalore.html",
+      "source_type": "secondary",
+      "date_accessed": "2026-12-14",
+      "confidence": "medium",
+      "note": "Tracker page read on 14 Dec 2026. Indian Oil's own page could not be fetched. Same tracker: Nov 2026 ₹2,909; Oct ₹2,898; peak Jun 2026 ₹3,198; Feb 2026 ₹1,814 — i.e. it swung ~75% within a year. Equivalent ≈ ₹154 per kg."
+    },
+    {
+      "id": "lpg_19kg_delhi_dec2026",
+      "claim": "Commercial 19 kg LPG cylinder rose ₹20 from 1 December 2026 — Delhi ₹2,840 (from ₹2,820), per the oil marketing companies.",
+      "value": 2840,
+      "unit": "INR per 19 kg cylinder (Delhi)",
+      "source_title": "Business Today — Commercial LPG price hike Dec 2026",
+      "source_url": "https://www.businesstoday.in/latest/economy/story/commercial-lpg-price-hike-december-2026-19-kg-cylinder-rates-570392-2026-12-01",
+      "source_type": "secondary",
+      "date_accessed": "2026-12-14",
+      "confidence": "high",
+      "note": "Cross-check for the Bengaluru figure. OneIndia gives same Delhi figure."
+    },
+    {
+      "id": "milk_nandini_toned",
+      "claim": "Nandini toned milk (Karnataka, KMF) costs ₹54 per litre after an ₹8/litre hike in November 2026 (earlier ₹46).",
+      "value": 54,
+      "unit": "INR per litre",
+      "source_title": "Dairy News Today — Nandini milk prices rise by ₹8–₹12 per litre (4 Nov 2026)",
+      "source_url": "https://dairynews.today/news/nandini_milk_prices_rise_by_8_12_per_litre_in_mysuru_4227860.html",
+      "source_type": "secondary",
+      "date_accessed": "2026-12-14",
+      "confidence": "medium",
+      "note": "Hike approved by Karnataka govt effective 1 Nov 2026 (OneIndia). Report is from Mysuru union; Bengaluru (BAMUL) rate assumed same state-wide price — verify on packet MRP. Homogenised reportedly ₹56, Shubham ₹64."
+    },
+    {
+      "id": "tea_auction_price",
+      "claim": "Tea Board all-India auction average price for tea, July 2026: ₹213.55/kg (South India ₹125.31/kg, North India ₹243.12/kg) — provisional.",
+      "value": 213.55,
+      "unit": "INR per kg (wholesale auction)",
+      "source_title": "Tea Board India — Month-wise prices of all tea at Indian auctions 2026-27",
+      "source_url": "https://www.teaboard.gov.in/pdf/Monthly_Price_2026_and_2026-27.pdf",
+      "source_type": "primary",
+      "date_accessed": "2026-12-14",
+      "confidence": "high",
+      "note": "Auction (wholesale) price, not retail. Retail loose CTC dust bought by stalls costs more (see tea_retail_range)."
+    },
+    {
+      "id": "tea_retail_range",
+      "claim": "Retail/bulk CTC tea dust prices seen online range roughly ₹100–₹300 per kg (IndiaMART seller listings ₹100–₹272/kg; branded 1 kg Kanan Devan ≈ ₹301 on Amazon).",
+      "value": [
+        100,
+        300
+      ],
+      "unit": "INR per kg (range)",
+      "source_title": "IndiaMART CTC dust listings / price-history.in",
+      "source_url": "https://m.indiamart.com/impcat/ctc-tea.html",
+      "source_type": "secondary",
+      "date_accessed": "2026-12-14",
+      "confidence": "low",
+      "note": "Seller asking prices, undated, vary by quality. Use as a range only. Worked example uses ₹300/kg (upper, branded) with ₹200–400 sensitivity."
+    },
+    {
+      "id": "sugar_retail_bengaluru",
+      "claim": "Sugar retail price in Bengaluru, mid-September 2026: ₹64/kg (wholesale ₹55/kg).",
+      "value": 64,
+      "unit": "INR per kg",
+      "source_title": "news24online — Sugar price today, 19 Sep 2026",
+      "source_url": "https://news24online.com/business/sugar-price-today-september-19-government-eases-cap-as-prices-fall-10-check-latest-sugar-prices-in-delhi-mumbai-bengaluru-chennai-kolkata-hyderabad-noida-lucknow/928109/",
+      "source_type": "secondary",
+      "date_accessed": "2026-12-14",
+      "confidence": "medium",
+      "note": "Article does not name its data source. Consumer Affairs ministry data (reported by Deccan Herald/Telangana Today) put the all-India average at ~₹60–64/kg in Aug–Sep 2026. Official daily data: fcainfoweb.nic.in."
+    },
+    {
+      "id": "paper_cup_price",
+      "claim": "Bulk single-wall 90 ml paper tea cups are listed at about ₹0.50–₹0.65 each; printed cups around ₹1.5; very large orders as low as ₹0.25–0.26.",
+      "value": [
+        0.5,
+        1.5
+      ],
+      "unit": "INR per cup (range)",
+      "source_title": "IndiaMART — Disposable paper tea cup listings",
+      "source_url": "https://m.indiamart.com/impcat/paper-tea-cup.html",
+      "source_type": "secondary",
+      "date_accessed": "2026-12-14",
+      "confidence": "low",
+      "note": "Undated marketplace listings with large minimum orders (often 25,000+). Small stalls buying in small packs likely pay more. Many stalls use washable glasses instead."
+    },
+    {
+      "id": "blr_cup_price_sep2026",
+      "claim": "In Bengaluru, smaller hotels and tea stalls raised tea/coffee from ₹15 to ₹16–18 a cup in September 2026 (sugar/jaggery costs); bigger hotels went from ₹20–30 to ₹22–33.",
+      "value": [
+        15,
+        18
+      ],
+      "unit": "INR per cup",
+      "source_title": "OneIndia — Bengaluru hotels quietly hike coffee, tea prices by Rs 2-3 (7 Sep 2026)",
+      "source_url": "https://www.oneindia.com/bengaluru/bengaluru-hotels-quietly-hike-coffee-tea-prices-by-rs-2-3-amid-rising-sugar-jaggery-costs-8197717.html",
+      "source_type": "secondary",
+      "date_accessed": "2026-12-14",
+      "confidence": "medium",
+      "note": "Reported/typical; prices vary by area."
+    },
+    {
+      "id": "blr_cup_price_nov2026",
+      "claim": "After the November 2026 Nandini milk hike, Bengaluru hotels, darshinis and small shops raised tea and coffee by another ₹3–₹5 per cup (some coffee ₹20 → ₹25).",
+      "value": [
+        3,
+        5
+      ],
+      "unit": "INR increase per cup",
+      "source_title": "Dairy News Today — Bengaluru eateries raise tea and coffee prices by ₹3 to ₹5 (3 Nov 2026)",
+      "source_url": "https://dairynews.today/news/bengaluru_eateries_raise_tea_and_coffee_prices_by_3_to_5_4423808.html",
+      "source_type": "secondary",
+      "date_accessed": "2026-12-14",
+      "confidence": "medium",
+      "note": "So a typical Bengaluru stall cup in late 2026 is roughly ₹15–₹22 (inference from the two reports; hotels ₹20–48 per Hans India 31 Oct 2026)."
+    },
+    {
+      "id": "cup_price_other_examples",
+      "claim": "Reported chai prices elsewhere span ~₹7 to ₹25 a cup: Dolly Chaiwala (Nagpur) ~₹7; 'Bewafa Chai Wala' (Bihar) ₹10–25 by flavour; Pune's Yewle ~₹10 (2018); Business Today assumes ₹15–20 for metros.",
+      "value": [
+        7,
+        25
+      ],
+      "unit": "INR per cup",
+      "source_title": "Various (see note)",
+      "source_url": "https://www.businesstoday.in/visualstories/money/how-one-tea-stall-can-earn-18-lakh-a-year-the-simple-math-behind-it-236034-23-05-2025",
+      "source_type": "secondary",
+      "date_accessed": "2026-12-14",
+      "confidence": "low",
+      "note": "Mix of years and cities; media/owner claims. Use only to show 'price depends on city and brand'."
+    },
+    {
+      "id": "cups_per_day_reported",
+      "claim": "Reported cups sold per day range widely: ~300 for an ordinary stall (Al Jazeera 2016 profile; Business Today's example), ~350–500 (Dolly Chaiwala, media estimate), ~400 (Patna graduate stall, YourStory), ~1,000 (Bewafa Chai Wala, self-reported), 3,000–4,000 across a famous multi-outlet Pune brand (Yewle, self-reported).",
+      "value": [
+        300,
+        1000
+      ],
+      "unit": "cups per day (typical busy single stall range)",
+      "source_title": "Al Jazeera — The chai walas of India (2016); YourStory; Business Standard (Yewle, 2018)",
+      "source_url": "https://www.aljazeera.com/gallery/2016/10/28/the-chai-walas-of-india",
+      "source_type": "secondary",
+      "date_accessed": "2026-12-14",
+      "confidence": "low",
+      "note": "No systematic survey found. Numbers above ~1,000/day come from famous, multi-outlet or viral brands — survivor bias. Treat 150–500/day as a reasonable illustrative range for an ordinary stall."
+    },
+    {
+      "id": "kiosk_rent_blr",
+      "claim": "Small commercial shops in Bengaluru (100–140 sq ft) are listed for rent around ₹10,000 a month, often with ~₹1 lakh security deposit and ~10% yearly increase.",
+      "value": 10000,
+      "unit": "INR per month (asking rent)",
+      "source_title": "OneCity Property / Housing.com listings (Bengaluru)",
+      "source_url": "https://www.onecityproperty.com/properties/120-sqft-commercial-shop-for-rent-near-benniganahalli-metro-station",
+      "source_type": "secondary",
+      "date_accessed": "2026-12-14",
+      "confidence": "low",
+      "note": "Asking rents from listings, not paid rents; prime high-footfall spots (metro exits, tech parks) cost far more. A pavement stall under the Street Vendors Act pays a vending fee instead of rent."
+    },
+    {
+      "id": "viral_bt_18lakh",
+      "claim": "Business Today's 'tea stall can earn ₹18 lakh a year' story is gross revenue (₹15 × 300 cups × 30 days ≈ ₹1.35 lakh/month), not profit; it deducts only a ₹5 ingredient cost and ignores rent, wages, gas, licences.",
+      "value": 1800000,
+      "unit": "INR per year (revenue headline)",
+      "source_title": "Business Today — How one tea stall can earn ₹18 lakh a year (visual story, May 2025)",
+      "source_url": "https://www.businesstoday.in/visualstories/money/how-one-tea-stall-can-earn-18-lakh-a-year-the-simple-math-behind-it-236034-23-05-2025",
+      "source_type": "secondary",
+      "date_accessed": "2026-12-14",
+      "confidence": "high",
+      "note": "Good teaching example of revenue vs profit confusion. Confidence refers to what the article says, not to the earnings."
+    },
+    {
+      "id": "viral_kumbh_chaiwala",
+      "claim": "A content creator's tea stall at the Kumbh Mela claimed ~₹5,000 profit in one day, and the reel extrapolated it to ~₹1.5 lakh a month.",
+      "value": 5000,
+      "unit": "INR profit claimed in one day",
+      "source_title": "Deccan Herald — Kumbh chaiwala claims he earned Rs 5,000 profit in a day",
+      "source_url": "https://www.deccanherald.com/india/uttar-pradesh/kumbh-chaiwala-claims-he-earned-rs-5000-profit-in-a-day-by-selling-tea-rs-150000-ek-month-ka-3403970",
+      "source_type": "secondary",
+      "date_accessed": "2026-12-14",
+      "confidence": "low",
+      "note": "Article page blocked (403); details from search excerpt. Kumbh is a once-in-years mega crowd; one day's sales don't scale to a month."
+    },
+    {
+      "id": "viral_dolly_fee",
+      "claim": "Dolly Chaiwala's widely shared '₹5 lakh' figure was reportedly a fee quoted for a one-day public appearance abroad — celebrity income, not tea-stall income.",
+      "value": 500000,
+      "unit": "INR (claimed appearance fee)",
+      "source_title": "Deccan Herald — Kuwait vlogger spills the tea about Dolly Chaiwala's demands",
+      "source_url": "https://deccanherald.com/india/rs-5-lakh-5-star-hotel-kuwait-vlogger-spills-the-tea-about-dolly-chaiwalas-demands-3176423",
+      "source_type": "secondary",
+      "date_accessed": "2026-12-14",
+      "confidence": "low",
+      "note": "Single vlogger's account, unverified. Use only to show that famous chaiwalas earn from fame, not from cups."
+    },
+    {
+      "id": "viral_momo_1lakh",
+      "claim": "A Bengaluru reel claimed a momo seller earns ₹1 lakh a day; NewsX said it could not independently verify the claim and commenters doubted the ~950 plates in five hours assumption.",
+      "value": 100000,
+      "unit": "INR per day (claimed revenue)",
+      "source_title": "NewsX — Momos seller earning 1 lakh a day viral video",
+      "source_url": "https://www.newsx.com/viral-news/momos-seller-earning-1-lakh-a-day-viral-video-claims-bengaluru-street-vendor-makes-more-than-bcom-graduates-internet-explodes-110678",
+      "source_type": "secondary",
+      "date_accessed": "2026-12-14",
+      "confidence": "medium",
+      "note": "Not chai, but the same viral '₹1 lakh a day' pattern. No credible source found verifying any chai stall earning ₹1 lakh/day."
+    },
+    {
+      "id": "yewle_revenue_claim",
+      "claim": "Pune's Yewle Tea House founder said in 2018 his outlets sold 3,000–4,000 cups a day and took in about ₹10–12 lakh a month — a multi-outlet brand's self-reported revenue, not one stall's profit.",
+      "value": [
+        1000000,
+        1200000
+      ],
+      "unit": "INR per month (self-reported revenue)",
+      "source_title": "Business Standard (via PressReader, 10 Mar 2018) — Makes ~12 lakh a month selling tea",
+      "source_url": "https://www.pressreader.com/india/business-standard/20180310/282102047186345",
+      "source_type": "secondary",
+      "date_accessed": "2026-12-14",
+      "confidence": "low",
+      "note": "Self-reported; unclear if revenue or profit; multiple outlets and staff."
+    },
+    {
+      "id": "citizenmatters_panipuri",
+      "claim": "A Bengaluru pani-puri stall (Citizen Matters, 2022) took ~₹900–1,200 a day, spent ~₹200–300 on materials and made ~₹750/day (~₹22,500/month) for the owner; the worker running it was paid ₹9,000/month plus food and lodging.",
+      "value": 22500,
+      "unit": "INR per month (owner's profit, one case)",
+      "source_title": "Citizen Matters — Pani puri vendor Ajay makes tidy profit for boss, but gets little for himself (3 Jun 2022)",
+      "source_url": "https://citizenmatters.in/got-goppa-street-vendor-economics/",
+      "source_type": "secondary",
+      "date_accessed": "2026-12-14",
+      "confidence": "medium",
+      "note": "Single case study, closest credible Bengaluru street-food unit economics found. Not chai."
+    },
+    {
+      "id": "chain_chaayos_fy25",
+      "claim": "Even India's large organised chai chains are loss-making: Chaayos reported FY25 revenue ~₹310.6 crore and a net loss of ~₹25.4 crore (loss down 53%).",
+      "value": -254000000,
+      "unit": "INR net loss FY25",
+      "source_title": "Entrackr — Chaayos crosses Rs 300 Cr revenue in FY25",
+      "source_url": "https://entrackr.com/fintrackr/chaayos-crosses-rs-300-cr-revenue-in-fy25-ebitda-jumps-65x-11088950",
+      "source_type": "secondary",
+      "date_accessed": "2026-12-14",
+      "confidence": "medium",
+      "note": "From RoC filings as reported by Entrackr. Chai Point FY25 net loss ~₹40 crore (single aggregator, lower confidence)."
+    },
+    {
+      "id": "mba_chaiwala_turnover",
+      "claim": "MBA Chai Wala was reported (2022) as a ~₹4 crore turnover business with ~50 outlets; audited recent revenue/profit not public.",
+      "value": 40000000,
+      "unit": "INR turnover (2022, reported)",
+      "source_title": "YourStory — Meet 'chaiwala' who dropped out of MBA to sell tea, built Rs 4 Cr turnover business",
+      "source_url": "https://yourstory.com/smbstory/mba-chaiwala-entrepreneur-prafull-billore-tea-business-success-story",
+      "source_type": "secondary",
+      "date_accessed": "2026-12-14",
+      "confidence": "low",
+      "note": "Turnover ≠ profit; franchise model; higher figures (₹30 crore+) circulating online lack a primary source."
+    },
+    {
+      "id": "msme_closures_2024_25",
+      "claim": "Ministry of MSME told Parliament that 35,567 Udyam-registered MSMEs shut down in FY2024-25 (as on 28 Feb 2025); other replies give ~31,663 (to 29 Jan 2025) and 39,446 (full year).",
+      "value": 35567,
+      "unit": "enterprises closed (FY2024-25, partial)",
+      "source_title": "The Wire — Over 35,000 MSMEs closed in 2024-25 (citing MoS MSME reply)",
+      "source_url": "https://thewire.in/economy/over-35000-msmes-closed-in-2024-25-nearly-double-of-last-year",
+      "source_type": "secondary",
+      "date_accessed": "2026-12-14",
+      "confidence": "medium",
+      "note": "Counts only enterprises that formally deregistered on Udyam — most tiny stalls never register or deregister, so this understates real closures. No Indian survival-rate statistic for micro food businesses was found."
+    },
+    {
+      "id": "survival_rate_us_bls",
+      "claim": "General benchmark (USA, not India): of business establishments born in March 2013, 79.6% survived 1 year, 50.6% survived 5 years and 34.7% survived 10 years.",
+      "value": [
+        79.6,
+        50.6,
+        34.7
+      ],
+      "unit": "% surviving at 1, 5, 10 years",
+      "source_title": "US Bureau of Labor Statistics — The Economics Daily (12 Jan 2024)",
+      "source_url": "https://www.bls.gov/opub/ted/2024/34-7-percent-of-business-establishments-born-in-2013-were-still-operating-in-2023.htm",
+      "source_type": "primary",
+      "date_accessed": "2026-12-14",
+      "confidence": "high",
+      "note": "US data used only because no comparable Indian official survival statistic was found. Rule of thumb: about 1 in 5 new businesses closes in year 1, about half within 5 years."
+    },
+    {
+      "id": "startup_90pct_claim",
+      "claim": "The oft-quoted '90% of Indian startups fail within 5 years' is attributed to an IBM–Oxford Economics study (2017) and refers to tech startups, not tea stalls.",
+      "value": 90,
+      "unit": "% (claimed)",
+      "source_title": "Inc42 — 90% of Indian startups fail within first 5 years: IBM and Oxford study",
+      "source_url": "https://inc42.com/buzz/90-indian-startups-fail-within-first-5-years-ibm-oxford-study",
+      "source_type": "secondary",
+      "date_accessed": "2026-12-14",
+      "confidence": "low",
+      "note": "Methodology unclear; avoid using as a hard number. Mention only if contrasting with BLS data."
+    },
+    {
+      "id": "udyam_free",
+      "claim": "Udyam (MSME) registration is completely free, online, paperless and based on self-declaration; only an Aadhaar number is needed, and no private agent is authorised to charge for it.",
+      "value": 0,
+      "unit": "INR fee",
+      "source_title": "Udyam Registration portal (Ministry of MSME)",
+      "source_url": "https://udyamregistration.gov.in/",
+      "source_type": "primary",
+      "date_accessed": "2026-12-14",
+      "confidence": "high",
+      "note": "Portal warns 'Beware of Fake Sites'. Registration is voluntary but needed to access MSME benefits (priority-sector loans, schemes)."
+    },
+    {
+      "id": "udyam_micro_definition",
+      "claim": "A micro enterprise is one with investment up to ₹2.5 crore and turnover up to ₹10 crore (revised from ₹1 crore / ₹5 crore from 1 April 2025, S.O. 1364(E)).",
+      "value": [
+        25000000,
+        100000000
+      ],
+      "unit": "INR [investment, turnover] upper limits",
+      "source_title": "Udyam Registration portal (Ministry of MSME)",
+      "source_url": "https://udyamregistration.gov.in/",
+      "source_type": "primary",
+      "date_accessed": "2026-12-14",
+      "confidence": "high",
+      "note": "Every chai stall is a 'micro' enterprise by this definition."
+    },
+    {
+      "id": "svanidhi_tranches",
+      "claim": "PM SVANidhi gives street vendors collateral-free working-capital loans: 1st tranche up to ₹15,000 (raised from ₹10,000), 2nd up to ₹25,000 (from ₹20,000), 3rd ₹50,000 — each after repaying the previous one.",
+      "value": [
+        15000,
+        25000,
+        50000
+      ],
+      "unit": "INR per tranche",
+      "source_title": "PIB Backgrounder — SVANidhi: Empowering Street Vendors (20 Dec 2025)",
+      "source_url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/dec/doc20251220739401.pdf",
+      "source_type": "primary",
+      "date_accessed": "2026-12-14",
+      "confidence": "high",
+      "note": "Restructuring approved by Union Cabinet 27 Aug 2025. Tenures per MoHUA guidelines (12/18/36 months) seen only in secondary summaries — medium confidence."
+    },
+    {
+      "id": "svanidhi_extension",
+      "claim": "PM SVANidhi lending is extended to 31 March 2030, outlay ₹7,332 crore, aiming to cover 1.15 crore vendors; vendors who repay the 2nd loan on time can get a UPI-linked RuPay credit card.",
+      "value": 7332,
+      "unit": "INR crore outlay",
+      "source_title": "PIB Backgrounder — SVANidhi: Empowering Street Vendors (20 Dec 2025)",
+      "source_url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/dec/doc20251220739401.pdf",
+      "source_type": "primary",
+      "date_accessed": "2026-12-14",
+      "confidence": "high",
+      "note": "A May 2026 PIB/MoHUA document mentions credit cards 'up to ₹30,000' — not verified here."
+    },
+    {
+      "id": "svanidhi_cashback",
+      "claim": "PM SVANidhi offers digital-payment cashback: up to ₹1,200 a year on sales (max ₹100/month) and up to ₹400 on wholesale purchases of ₹2,000+.",
+      "value": 1200,
+      "unit": "INR per year (max sales cashback)",
+      "source_title": "PIB Backgrounder — SVANidhi: Empowering Street Vendors (20 Dec 2025)",
+      "source_url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/dec/doc20251220739401.pdf",
+      "source_type": "primary",
+      "date_accessed": "2026-12-14",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "id": "startup_cost_bt",
+      "claim": "Business Today's illustration puts the setup cost for a basic tea stall at about ₹50,000.",
+      "value": 50000,
+      "unit": "INR (illustrative setup cost)",
+      "source_title": "Business Today — How one tea stall can earn ₹18 lakh a year",
+      "source_url": "https://www.businesstoday.in/visualstories/money/how-one-tea-stall-can-earn-18-lakh-a-year-the-simple-math-behind-it-236034-23-05-2025",
+      "source_type": "secondary",
+      "date_accessed": "2026-12-14",
+      "confidence": "low",
+      "note": "Illustrative, no breakdown. A rented shop in Bengaluru may also need a ~₹1 lakh security deposit (see kiosk_rent_blr)."
+    }
+  ],
+  "worked_example": {
+    "label": "ILLUSTRATIVE ONLY — not a measured stall. Inputs are sourced prices (see fact ids); quantities per cup, LPG use, wages and day counts are stated assumptions.",
+    "inputs": {
+      "milk_price_per_litre": {
+        "value": 54,
+        "fact_id": "milk_nandini_toned"
+      },
+      "tea_price_per_kg": {
+        "value": 300,
+        "range": [
+          200,
+          400
+        ],
+        "fact_id": "tea_retail_range",
+        "note": "auction avg ₹214/kg (tea_auction_price); retail dust higher"
+      },
+      "sugar_price_per_kg": {
+        "value": 64,
+        "fact_id": "sugar_retail_bengaluru"
+      },
+      "lpg_price_per_kg": {
+        "value": 154.03,
+        "derivation": "₹2,926.50 / 19 kg",
+        "fact_id": "lpg_19kg_bengaluru_dec2026"
+      },
+      "paper_cup_each": {
+        "value": 0.6,
+        "range": [
+          0.5,
+          1.5
+        ],
+        "fact_id": "paper_cup_price"
+      }
+    },
+    "recipe_assumptions_per_cup": {
+      "milk_ml": 100,
+      "tea_g": 2.5,
+      "sugar_g": 9,
+      "lpg_g": 3,
+      "cup": "one 90 ml paper cup",
+      "lpg_note": "Physics estimate (assumption, low confidence): heating ~130 ml liquid by ~75°C needs ≈41 kJ; LPG ≈46 MJ/kg; at ~35% open-burner efficiency ≈2.5 g LPG, plus boiling/simmering → assume 2–5 g per cup.",
+      "milk_note": "Many street stalls dilute milk with water (e.g. 60–80 ml milk per cup), which lowers cost — 'low' scenario uses 70 ml."
+    },
+    "formula": "cost_per_cup = (milk_ml/1000 × milk_₹/L) + (tea_g/1000 × tea_₹/kg) + (sugar_g/1000 × sugar_₹/kg) + (lpg_g/1000 × LPG_₹/kg) + cup_₹",
+    "per_cup_cost": {
+      "base": {
+        "parts": {
+          "milk": 5.4,
+          "tea": 0.75,
+          "sugar": 0.58,
+          "gas": 0.46,
+          "cup": 0.6
+        },
+        "total": 7.79
+      },
+      "low": {
+        "parts": {
+          "milk": 3.78,
+          "tea": 0.4,
+          "sugar": 0.51,
+          "gas": 0.31,
+          "cup": 0.5
+        },
+        "total": 5.5,
+        "assumes": "70 ml milk, 2 g tea @₹200/kg, 8 g sugar, 2 g LPG, ₹0.50 cup"
+      },
+      "high": {
+        "parts": {
+          "milk": 5.4,
+          "tea": 1.2,
+          "sugar": 0.64,
+          "gas": 0.77,
+          "cup": 1.5
+        },
+        "total": 9.51,
+        "assumes": "100 ml milk, 3 g tea @₹400/kg, 10 g sugar, 5 g LPG, ₹1.50 cup"
+      }
+    },
+    "gross_margin_per_cup_at_15": 7.21,
+    "monthly_fixed_costs_assumed": {
+      "basic": {
+        "rent": 10000,
+        "helper_wage": 12000,
+        "misc_water_power_cleaning_wastage_licences": 3000
+      },
+      "basic_total": 25000,
+      "busy": {
+        "rent": 10000,
+        "two_helpers": 24000,
+        "misc": 5000
+      },
+      "busy_total": 39000,
+      "note": "Rent from kiosk_rent_blr (asking rent); helper wage is an assumption (Citizen Matters 2022 case: ₹9,000 + food & lodging). Owner's own 12+ hour day is NOT paid — the 'profit' is effectively the owner's salary."
+    },
+    "monthly_scenarios": {
+      "slow_150_cups_at_15": {
+        "cups_per_day": 150,
+        "price_per_cup": 15,
+        "days": 30,
+        "revenue": 67500,
+        "variable_costs": 35055,
+        "contribution": 32445,
+        "fixed_costs": 25000,
+        "net_profit_before_owner_salary": 7445
+      },
+      "steady_300_cups_at_15": {
+        "cups_per_day": 300,
+        "price_per_cup": 15,
+        "days": 30,
+        "revenue": 135000,
+        "variable_costs": 70110,
+        "contribution": 64890,
+        "fixed_costs": 25000,
+        "net_profit_before_owner_salary": 39890
+      },
+      "busy_600_cups_at_18": {
+        "cups_per_day": 600,
+        "price_per_cup": 18,
+        "days": 30,
+        "revenue": 324000,
+        "variable_costs": 140220,
+        "contribution": 183780,
+        "fixed_costs": 39000,
+        "net_profit_before_owner_salary": 144780
+      }
+    },
+    "break_even_cups_per_day_at_15": 116.0,
+    "viral_claim_checks": {
+      "revenue_1_lakh_per_day_at_15": {
+        "cups_per_day": 6667,
+        "per_minute_over_12h": 9.3
+      },
+      "profit_1_lakh_per_day_at_15": {
+        "cups_per_day_needed": 13870,
+        "note": "before rent/wages; ≈23× the busy 600-cup scenario, ≈46× the steady 300-cup one"
+      },
+      "revenue_1_lakh_per_hour_at_15": {
+        "cups_per_hour": 6667,
+        "cups_per_minute": 111.0
+      }
+    },
+    "caveats": [
+      "30 selling days/month assumed; real stalls lose days to rain, festivals, eviction drives, illness.",
+      "No snacks/biscuits/cigarette sales included — many stalls rely on these for margin.",
+      "Prices move fast: commercial LPG swung from ₹1,814 to ₹3,198 in Bengaluru within 2026; Nandini milk rose ₹8/L in Nov 2026.",
+      "Composition GST (5% of turnover) would apply only above ₹20 lakh turnover — the busy scenario (~₹38.9 lakh/yr) would cross it."
+    ]
+  }
+}
