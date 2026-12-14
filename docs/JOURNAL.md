@@ -1,5 +1,15 @@
 # GAME — Development Journal
 
+## 2026-12-14 — GAME website: lesson videos moved to private Cloudflare storage
+
+**The three lesson films now live in a private Cloudflare R2 bucket ("game-lessons"), and the site streams them from there to signed-in students.**
+
+- **Why:** The films must never leave the platform, and they can't sit in the public GitHub repo or on this Mac once the site runs on Vercel.
+- **Structural decisions:** The site keeps checking each student's login, then fetches the requested piece of video from R2 with a read-only key and passes it on. The bucket's address is never sent to the browser, so there is no link to share. The alternative was short-lived direct links to R2, which are faster but can be copied and shared for a few minutes. Without R2 settings, the site still plays the copies on this Mac, for offline work.
+- **What works now:** All three films are in R2 (sizes checked against the originals), and the read-only key reads them. A signed-out visitor is still refused.
+- **Left undone:** End-to-end playback while signed in has not been re-tested, because the local database app (OrbStack) would not start. The same four R2 settings still need to be added to Vercel. An empty bucket named "game" was also created during setup; it can be deleted.
+- **Open questions for the founder:** None.
+
 ## 2026-12-14 — GAME website: real brain and firing neurons in the hero
 
 **The hero brain is now built from a real MRI brain scan and real reconstructed human neurons, and the ENTER button sits at the centre of the brain.**
